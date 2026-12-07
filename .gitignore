@@ -1,0 +1,13 @@
+# SQLite database (created automatically on first run)
+data/sales.db
+
+# Firebase service-account key - NEVER commit this file.
+# Anyone with it can read/write your whole Firestore project.
+firebase_config/serviceAccountKey.json
+
+# Python caches and virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/

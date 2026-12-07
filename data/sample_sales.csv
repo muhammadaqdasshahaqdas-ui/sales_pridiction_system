@@ -1,0 +1,3346 @@
+date,product_id,product_name,category,quantity,amount
+2025-01-01,P001,Basmati Rice 5kg,Grocery,20,250.0
+2025-01-02,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-01-03,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-01-04,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-01-05,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-01-06,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-01-07,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-01-08,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-01-09,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-01-10,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-01-11,P001,Basmati Rice 5kg,Grocery,26,325.0
+2025-01-12,P001,Basmati Rice 5kg,Grocery,19,237.5
+2025-01-13,P001,Basmati Rice 5kg,Grocery,11,137.5
+2025-01-14,P001,Basmati Rice 5kg,Grocery,14,175.0
+2025-01-15,P001,Basmati Rice 5kg,Grocery,16,200.0
+2025-01-16,P001,Basmati Rice 5kg,Grocery,12,150.0
+2025-01-17,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-01-18,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-01-19,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-01-20,P001,Basmati Rice 5kg,Grocery,14,175.0
+2025-01-21,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-01-22,P001,Basmati Rice 5kg,Grocery,12,150.0
+2025-01-23,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-01-24,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-01-25,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-01-26,P001,Basmati Rice 5kg,Grocery,14,175.0
+2025-01-27,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-01-28,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-01-29,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-01-30,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-01-31,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-02-01,P001,Basmati Rice 5kg,Grocery,27,337.5
+2025-02-02,P001,Basmati Rice 5kg,Grocery,11,137.5
+2025-02-03,P001,Basmati Rice 5kg,Grocery,13,162.5
+2025-02-04,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-02-05,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-02-06,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-02-07,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-02-08,P001,Basmati Rice 5kg,Grocery,16,200.0
+2025-02-09,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-02-10,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-02-11,P001,Basmati Rice 5kg,Grocery,13,162.5
+2025-02-12,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-02-13,P001,Basmati Rice 5kg,Grocery,24,300.0
+2025-02-14,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-02-15,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-02-16,P001,Basmati Rice 5kg,Grocery,19,237.5
+2025-02-17,P001,Basmati Rice 5kg,Grocery,13,162.5
+2025-02-18,P001,Basmati Rice 5kg,Grocery,12,150.0
+2025-02-19,P001,Basmati Rice 5kg,Grocery,20,250.0
+2025-02-20,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-02-21,P001,Basmati Rice 5kg,Grocery,20,250.0
+2025-02-22,P001,Basmati Rice 5kg,Grocery,14,175.0
+2025-02-23,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-02-24,P001,Basmati Rice 5kg,Grocery,10,125.0
+2025-02-25,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-02-26,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-02-27,P001,Basmati Rice 5kg,Grocery,28,350.0
+2025-02-28,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-03-01,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-03-02,P001,Basmati Rice 5kg,Grocery,29,362.5
+2025-03-03,P001,Basmati Rice 5kg,Grocery,16,200.0
+2025-03-04,P001,Basmati Rice 5kg,Grocery,14,175.0
+2025-03-05,P001,Basmati Rice 5kg,Grocery,16,200.0
+2025-03-06,P001,Basmati Rice 5kg,Grocery,12,150.0
+2025-03-07,P001,Basmati Rice 5kg,Grocery,13,162.5
+2025-03-08,P001,Basmati Rice 5kg,Grocery,19,237.5
+2025-03-09,P001,Basmati Rice 5kg,Grocery,24,300.0
+2025-03-10,P001,Basmati Rice 5kg,Grocery,13,162.5
+2025-03-11,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-03-12,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-03-13,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-03-14,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-03-15,P001,Basmati Rice 5kg,Grocery,29,362.5
+2025-03-16,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-03-17,P001,Basmati Rice 5kg,Grocery,20,250.0
+2025-03-18,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-03-19,P001,Basmati Rice 5kg,Grocery,20,250.0
+2025-03-20,P001,Basmati Rice 5kg,Grocery,26,325.0
+2025-03-21,P001,Basmati Rice 5kg,Grocery,14,175.0
+2025-03-22,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-03-23,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-03-24,P001,Basmati Rice 5kg,Grocery,12,150.0
+2025-03-25,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-03-26,P001,Basmati Rice 5kg,Grocery,12,150.0
+2025-03-27,P001,Basmati Rice 5kg,Grocery,12,150.0
+2025-03-28,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-03-29,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-03-30,P001,Basmati Rice 5kg,Grocery,24,300.0
+2025-03-31,P001,Basmati Rice 5kg,Grocery,11,137.5
+2025-04-01,P001,Basmati Rice 5kg,Grocery,24,300.0
+2025-04-02,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-04-03,P001,Basmati Rice 5kg,Grocery,20,250.0
+2025-04-04,P001,Basmati Rice 5kg,Grocery,14,175.0
+2025-04-05,P001,Basmati Rice 5kg,Grocery,32,400.0
+2025-04-06,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-04-07,P001,Basmati Rice 5kg,Grocery,13,162.5
+2025-04-08,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-04-09,P001,Basmati Rice 5kg,Grocery,19,237.5
+2025-04-10,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-04-11,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-04-12,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-04-13,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-04-14,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-04-15,P001,Basmati Rice 5kg,Grocery,9,112.5
+2025-04-16,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-04-17,P001,Basmati Rice 5kg,Grocery,26,325.0
+2025-04-18,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-04-19,P001,Basmati Rice 5kg,Grocery,16,200.0
+2025-04-20,P001,Basmati Rice 5kg,Grocery,12,150.0
+2025-04-21,P001,Basmati Rice 5kg,Grocery,19,237.5
+2025-04-22,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-04-23,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-04-24,P001,Basmati Rice 5kg,Grocery,8,100.0
+2025-04-25,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-04-26,P001,Basmati Rice 5kg,Grocery,24,300.0
+2025-04-27,P001,Basmati Rice 5kg,Grocery,11,137.5
+2025-04-28,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-04-29,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-04-30,P001,Basmati Rice 5kg,Grocery,25,312.5
+2025-05-01,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-05-02,P001,Basmati Rice 5kg,Grocery,25,312.5
+2025-05-03,P001,Basmati Rice 5kg,Grocery,24,300.0
+2025-05-04,P001,Basmati Rice 5kg,Grocery,28,350.0
+2025-05-05,P001,Basmati Rice 5kg,Grocery,16,200.0
+2025-05-06,P001,Basmati Rice 5kg,Grocery,14,175.0
+2025-05-07,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-05-08,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-05-09,P001,Basmati Rice 5kg,Grocery,19,237.5
+2025-05-10,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-05-11,P001,Basmati Rice 5kg,Grocery,30,375.0
+2025-05-12,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-05-13,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-05-14,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-05-15,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-05-16,P001,Basmati Rice 5kg,Grocery,24,300.0
+2025-05-17,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-05-18,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-05-19,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-05-20,P001,Basmati Rice 5kg,Grocery,27,337.5
+2025-05-21,P001,Basmati Rice 5kg,Grocery,19,237.5
+2025-05-22,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-05-23,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-05-24,P001,Basmati Rice 5kg,Grocery,24,300.0
+2025-05-25,P001,Basmati Rice 5kg,Grocery,26,325.0
+2025-05-26,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-05-27,P001,Basmati Rice 5kg,Grocery,26,325.0
+2025-05-28,P001,Basmati Rice 5kg,Grocery,12,150.0
+2025-05-29,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-05-30,P001,Basmati Rice 5kg,Grocery,25,312.5
+2025-05-31,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-06-01,P001,Basmati Rice 5kg,Grocery,26,325.0
+2025-06-02,P001,Basmati Rice 5kg,Grocery,16,200.0
+2025-06-03,P001,Basmati Rice 5kg,Grocery,13,162.5
+2025-06-04,P001,Basmati Rice 5kg,Grocery,27,337.5
+2025-06-05,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-06-06,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-06-07,P001,Basmati Rice 5kg,Grocery,29,362.5
+2025-06-08,P001,Basmati Rice 5kg,Grocery,16,200.0
+2025-06-09,P001,Basmati Rice 5kg,Grocery,19,237.5
+2025-06-10,P001,Basmati Rice 5kg,Grocery,19,237.5
+2025-06-11,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-06-12,P001,Basmati Rice 5kg,Grocery,19,237.5
+2025-06-13,P001,Basmati Rice 5kg,Grocery,19,237.5
+2025-06-14,P001,Basmati Rice 5kg,Grocery,29,362.5
+2025-06-15,P001,Basmati Rice 5kg,Grocery,19,237.5
+2025-06-16,P001,Basmati Rice 5kg,Grocery,20,250.0
+2025-06-17,P001,Basmati Rice 5kg,Grocery,13,162.5
+2025-06-18,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-06-19,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-06-20,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-06-21,P001,Basmati Rice 5kg,Grocery,12,150.0
+2025-06-22,P001,Basmati Rice 5kg,Grocery,16,200.0
+2025-06-23,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-06-24,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-06-25,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-06-26,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-06-27,P001,Basmati Rice 5kg,Grocery,12,150.0
+2025-06-28,P001,Basmati Rice 5kg,Grocery,28,350.0
+2025-06-29,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-06-30,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-07-01,P001,Basmati Rice 5kg,Grocery,19,237.5
+2025-07-02,P001,Basmati Rice 5kg,Grocery,28,350.0
+2025-07-03,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-07-04,P001,Basmati Rice 5kg,Grocery,16,200.0
+2025-07-05,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-07-06,P001,Basmati Rice 5kg,Grocery,16,200.0
+2025-07-07,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-07-08,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-07-09,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-07-10,P001,Basmati Rice 5kg,Grocery,19,237.5
+2025-07-11,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-07-12,P001,Basmati Rice 5kg,Grocery,24,300.0
+2025-07-13,P001,Basmati Rice 5kg,Grocery,24,300.0
+2025-07-14,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-07-15,P001,Basmati Rice 5kg,Grocery,20,250.0
+2025-07-16,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-07-17,P001,Basmati Rice 5kg,Grocery,19,237.5
+2025-07-18,P001,Basmati Rice 5kg,Grocery,20,250.0
+2025-07-19,P001,Basmati Rice 5kg,Grocery,33,412.5
+2025-07-20,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-07-21,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-07-22,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-07-23,P001,Basmati Rice 5kg,Grocery,10,125.0
+2025-07-24,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-07-25,P001,Basmati Rice 5kg,Grocery,19,237.5
+2025-07-26,P001,Basmati Rice 5kg,Grocery,31,387.5
+2025-07-27,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-07-28,P001,Basmati Rice 5kg,Grocery,12,150.0
+2025-07-29,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-07-30,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-07-31,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-08-01,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-08-02,P001,Basmati Rice 5kg,Grocery,19,237.5
+2025-08-03,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-08-04,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-08-05,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-08-06,P001,Basmati Rice 5kg,Grocery,9,112.5
+2025-08-07,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-08-08,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-08-09,P001,Basmati Rice 5kg,Grocery,16,200.0
+2025-08-10,P001,Basmati Rice 5kg,Grocery,28,350.0
+2025-08-11,P001,Basmati Rice 5kg,Grocery,20,250.0
+2025-08-12,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-08-13,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-08-14,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-08-15,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-08-16,P001,Basmati Rice 5kg,Grocery,31,387.5
+2025-08-17,P001,Basmati Rice 5kg,Grocery,31,387.5
+2025-08-18,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-08-19,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-08-20,P001,Basmati Rice 5kg,Grocery,12,150.0
+2025-08-21,P001,Basmati Rice 5kg,Grocery,27,337.5
+2025-08-22,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-08-23,P001,Basmati Rice 5kg,Grocery,20,250.0
+2025-08-24,P001,Basmati Rice 5kg,Grocery,31,387.5
+2025-08-25,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-08-26,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-08-27,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-08-28,P001,Basmati Rice 5kg,Grocery,27,337.5
+2025-08-29,P001,Basmati Rice 5kg,Grocery,28,350.0
+2025-08-30,P001,Basmati Rice 5kg,Grocery,28,350.0
+2025-08-31,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-09-01,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-09-02,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-09-03,P001,Basmati Rice 5kg,Grocery,13,162.5
+2025-09-04,P001,Basmati Rice 5kg,Grocery,24,300.0
+2025-09-05,P001,Basmati Rice 5kg,Grocery,26,325.0
+2025-09-06,P001,Basmati Rice 5kg,Grocery,25,312.5
+2025-09-07,P001,Basmati Rice 5kg,Grocery,31,387.5
+2025-09-08,P001,Basmati Rice 5kg,Grocery,8,100.0
+2025-09-09,P001,Basmati Rice 5kg,Grocery,20,250.0
+2025-09-10,P001,Basmati Rice 5kg,Grocery,9,112.5
+2025-09-11,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-09-12,P001,Basmati Rice 5kg,Grocery,24,300.0
+2025-09-13,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-09-14,P001,Basmati Rice 5kg,Grocery,25,312.5
+2025-09-15,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-09-16,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-09-17,P001,Basmati Rice 5kg,Grocery,20,250.0
+2025-09-18,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-09-19,P001,Basmati Rice 5kg,Grocery,19,237.5
+2025-09-20,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-09-21,P001,Basmati Rice 5kg,Grocery,16,200.0
+2025-09-22,P001,Basmati Rice 5kg,Grocery,19,237.5
+2025-09-23,P001,Basmati Rice 5kg,Grocery,25,312.5
+2025-09-24,P001,Basmati Rice 5kg,Grocery,13,162.5
+2025-09-25,P001,Basmati Rice 5kg,Grocery,11,137.5
+2025-09-26,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-09-27,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-09-28,P001,Basmati Rice 5kg,Grocery,26,325.0
+2025-09-29,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-09-30,P001,Basmati Rice 5kg,Grocery,14,175.0
+2025-10-01,P001,Basmati Rice 5kg,Grocery,25,312.5
+2025-10-02,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-10-03,P001,Basmati Rice 5kg,Grocery,24,300.0
+2025-10-04,P001,Basmati Rice 5kg,Grocery,20,250.0
+2025-10-05,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-10-06,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-10-07,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-10-08,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-10-09,P001,Basmati Rice 5kg,Grocery,20,250.0
+2025-10-10,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-10-11,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-10-12,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-10-13,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-10-14,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-10-15,P001,Basmati Rice 5kg,Grocery,12,150.0
+2025-10-16,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-10-17,P001,Basmati Rice 5kg,Grocery,20,250.0
+2025-10-18,P001,Basmati Rice 5kg,Grocery,30,375.0
+2025-10-19,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-10-20,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-10-21,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-10-22,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-10-23,P001,Basmati Rice 5kg,Grocery,16,200.0
+2025-10-24,P001,Basmati Rice 5kg,Grocery,24,300.0
+2025-10-25,P001,Basmati Rice 5kg,Grocery,13,162.5
+2025-10-26,P001,Basmati Rice 5kg,Grocery,25,312.5
+2025-10-27,P001,Basmati Rice 5kg,Grocery,8,100.0
+2025-10-28,P001,Basmati Rice 5kg,Grocery,25,312.5
+2025-10-29,P001,Basmati Rice 5kg,Grocery,14,175.0
+2025-10-30,P001,Basmati Rice 5kg,Grocery,13,162.5
+2025-10-31,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-11-01,P001,Basmati Rice 5kg,Grocery,25,312.5
+2025-11-02,P001,Basmati Rice 5kg,Grocery,24,300.0
+2025-11-03,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-11-04,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-11-05,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-11-06,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-11-07,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-11-08,P001,Basmati Rice 5kg,Grocery,27,337.5
+2025-11-09,P001,Basmati Rice 5kg,Grocery,25,312.5
+2025-11-10,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-11-11,P001,Basmati Rice 5kg,Grocery,12,150.0
+2025-11-12,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-11-13,P001,Basmati Rice 5kg,Grocery,25,312.5
+2025-11-14,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-11-15,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-11-16,P001,Basmati Rice 5kg,Grocery,27,337.5
+2025-11-17,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-11-18,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-11-19,P001,Basmati Rice 5kg,Grocery,19,237.5
+2025-11-20,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-11-21,P001,Basmati Rice 5kg,Grocery,24,300.0
+2025-11-22,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-11-23,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-11-24,P001,Basmati Rice 5kg,Grocery,16,200.0
+2025-11-25,P001,Basmati Rice 5kg,Grocery,13,162.5
+2025-11-26,P001,Basmati Rice 5kg,Grocery,14,175.0
+2025-11-27,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-11-28,P001,Basmati Rice 5kg,Grocery,24,300.0
+2025-11-29,P001,Basmati Rice 5kg,Grocery,28,350.0
+2025-11-30,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-12-01,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-12-02,P001,Basmati Rice 5kg,Grocery,11,137.5
+2025-12-03,P001,Basmati Rice 5kg,Grocery,21,262.5
+2025-12-04,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-12-05,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-12-06,P001,Basmati Rice 5kg,Grocery,22,275.0
+2025-12-07,P001,Basmati Rice 5kg,Grocery,31,387.5
+2025-12-08,P001,Basmati Rice 5kg,Grocery,13,162.5
+2025-12-09,P001,Basmati Rice 5kg,Grocery,16,200.0
+2025-12-10,P001,Basmati Rice 5kg,Grocery,13,162.5
+2025-12-11,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-12-12,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-12-13,P001,Basmati Rice 5kg,Grocery,20,250.0
+2025-12-14,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-12-15,P001,Basmati Rice 5kg,Grocery,16,200.0
+2025-12-16,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-12-17,P001,Basmati Rice 5kg,Grocery,14,175.0
+2025-12-18,P001,Basmati Rice 5kg,Grocery,11,137.5
+2025-12-19,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-12-20,P001,Basmati Rice 5kg,Grocery,16,200.0
+2025-12-21,P001,Basmati Rice 5kg,Grocery,23,287.5
+2025-12-22,P001,Basmati Rice 5kg,Grocery,12,150.0
+2025-12-23,P001,Basmati Rice 5kg,Grocery,18,225.0
+2025-12-24,P001,Basmati Rice 5kg,Grocery,15,187.5
+2025-12-25,P001,Basmati Rice 5kg,Grocery,17,212.5
+2025-12-26,P001,Basmati Rice 5kg,Grocery,25,312.5
+2025-12-27,P001,Basmati Rice 5kg,Grocery,33,412.5
+2025-12-28,P001,Basmati Rice 5kg,Grocery,29,362.5
+2025-12-29,P001,Basmati Rice 5kg,Grocery,14,175.0
+2025-12-30,P001,Basmati Rice 5kg,Grocery,13,162.5
+2025-12-31,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-01-01,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-01-02,P001,Basmati Rice 5kg,Grocery,21,262.5
+2026-01-03,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-01-04,P001,Basmati Rice 5kg,Grocery,26,325.0
+2026-01-05,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-01-06,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-01-07,P001,Basmati Rice 5kg,Grocery,12,150.0
+2026-01-08,P001,Basmati Rice 5kg,Grocery,29,362.5
+2026-01-09,P001,Basmati Rice 5kg,Grocery,31,387.5
+2026-01-10,P001,Basmati Rice 5kg,Grocery,24,300.0
+2026-01-11,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-01-12,P001,Basmati Rice 5kg,Grocery,15,187.5
+2026-01-13,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-01-14,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-01-15,P001,Basmati Rice 5kg,Grocery,22,275.0
+2026-01-16,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-01-17,P001,Basmati Rice 5kg,Grocery,21,262.5
+2026-01-18,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-01-19,P001,Basmati Rice 5kg,Grocery,21,262.5
+2026-01-20,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-01-21,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-01-22,P001,Basmati Rice 5kg,Grocery,10,125.0
+2026-01-23,P001,Basmati Rice 5kg,Grocery,15,187.5
+2026-01-24,P001,Basmati Rice 5kg,Grocery,26,325.0
+2026-01-25,P001,Basmati Rice 5kg,Grocery,30,375.0
+2026-01-26,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-01-27,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-01-28,P001,Basmati Rice 5kg,Grocery,16,200.0
+2026-01-29,P001,Basmati Rice 5kg,Grocery,21,262.5
+2026-01-30,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-01-31,P001,Basmati Rice 5kg,Grocery,34,425.0
+2026-02-01,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-02-02,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-02-03,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-02-04,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-02-05,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-02-06,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-02-07,P001,Basmati Rice 5kg,Grocery,16,200.0
+2026-02-08,P001,Basmati Rice 5kg,Grocery,24,300.0
+2026-02-09,P001,Basmati Rice 5kg,Grocery,13,162.5
+2026-02-10,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-02-11,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-02-12,P001,Basmati Rice 5kg,Grocery,16,200.0
+2026-02-13,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-02-14,P001,Basmati Rice 5kg,Grocery,32,400.0
+2026-02-15,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-02-16,P001,Basmati Rice 5kg,Grocery,27,337.5
+2026-02-17,P001,Basmati Rice 5kg,Grocery,14,175.0
+2026-02-18,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-02-19,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-02-20,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-02-21,P001,Basmati Rice 5kg,Grocery,30,375.0
+2026-02-22,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-02-23,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-02-24,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-02-25,P001,Basmati Rice 5kg,Grocery,22,275.0
+2026-02-26,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-02-27,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-02-28,P001,Basmati Rice 5kg,Grocery,21,262.5
+2026-03-01,P001,Basmati Rice 5kg,Grocery,24,300.0
+2026-03-02,P001,Basmati Rice 5kg,Grocery,14,175.0
+2026-03-03,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-03-04,P001,Basmati Rice 5kg,Grocery,13,162.5
+2026-03-05,P001,Basmati Rice 5kg,Grocery,13,162.5
+2026-03-06,P001,Basmati Rice 5kg,Grocery,16,200.0
+2026-03-07,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-03-08,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-03-09,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-03-10,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-03-11,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-03-12,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-03-13,P001,Basmati Rice 5kg,Grocery,14,175.0
+2026-03-14,P001,Basmati Rice 5kg,Grocery,24,300.0
+2026-03-15,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-03-16,P001,Basmati Rice 5kg,Grocery,22,275.0
+2026-03-17,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-03-18,P001,Basmati Rice 5kg,Grocery,22,275.0
+2026-03-19,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-03-20,P001,Basmati Rice 5kg,Grocery,14,175.0
+2026-03-21,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-03-22,P001,Basmati Rice 5kg,Grocery,12,150.0
+2026-03-23,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-03-24,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-03-25,P001,Basmati Rice 5kg,Grocery,14,175.0
+2026-03-26,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-03-27,P001,Basmati Rice 5kg,Grocery,27,337.5
+2026-03-28,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-03-29,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-03-30,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-03-31,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-04-01,P001,Basmati Rice 5kg,Grocery,15,187.5
+2026-04-02,P001,Basmati Rice 5kg,Grocery,24,300.0
+2026-04-03,P001,Basmati Rice 5kg,Grocery,14,175.0
+2026-04-04,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-04-05,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-04-06,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-04-07,P001,Basmati Rice 5kg,Grocery,24,300.0
+2026-04-08,P001,Basmati Rice 5kg,Grocery,15,187.5
+2026-04-09,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-04-10,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-04-11,P001,Basmati Rice 5kg,Grocery,31,387.5
+2026-04-12,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-04-13,P001,Basmati Rice 5kg,Grocery,15,187.5
+2026-04-14,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-04-15,P001,Basmati Rice 5kg,Grocery,16,200.0
+2026-04-16,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-04-17,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-04-18,P001,Basmati Rice 5kg,Grocery,33,412.5
+2026-04-19,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-04-20,P001,Basmati Rice 5kg,Grocery,27,337.5
+2026-04-21,P001,Basmati Rice 5kg,Grocery,15,187.5
+2026-04-22,P001,Basmati Rice 5kg,Grocery,15,187.5
+2026-04-23,P001,Basmati Rice 5kg,Grocery,16,200.0
+2026-04-24,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-04-25,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-04-26,P001,Basmati Rice 5kg,Grocery,30,375.0
+2026-04-27,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-04-28,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-04-29,P001,Basmati Rice 5kg,Grocery,21,262.5
+2026-04-30,P001,Basmati Rice 5kg,Grocery,14,175.0
+2026-05-01,P001,Basmati Rice 5kg,Grocery,16,200.0
+2026-05-02,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-05-03,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-05-04,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-05-05,P001,Basmati Rice 5kg,Grocery,32,400.0
+2026-05-06,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-05-07,P001,Basmati Rice 5kg,Grocery,15,187.5
+2026-05-08,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-05-09,P001,Basmati Rice 5kg,Grocery,33,412.5
+2026-05-10,P001,Basmati Rice 5kg,Grocery,22,275.0
+2026-05-11,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-05-12,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-05-13,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-05-14,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-05-15,P001,Basmati Rice 5kg,Grocery,24,300.0
+2026-05-16,P001,Basmati Rice 5kg,Grocery,24,300.0
+2026-05-17,P001,Basmati Rice 5kg,Grocery,16,200.0
+2026-05-18,P001,Basmati Rice 5kg,Grocery,22,275.0
+2026-05-19,P001,Basmati Rice 5kg,Grocery,15,187.5
+2026-05-20,P001,Basmati Rice 5kg,Grocery,24,300.0
+2026-05-21,P001,Basmati Rice 5kg,Grocery,22,275.0
+2026-05-22,P001,Basmati Rice 5kg,Grocery,22,275.0
+2026-05-23,P001,Basmati Rice 5kg,Grocery,28,350.0
+2026-05-24,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-05-25,P001,Basmati Rice 5kg,Grocery,22,275.0
+2026-05-26,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-05-27,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-05-28,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-05-29,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-05-30,P001,Basmati Rice 5kg,Grocery,31,387.5
+2026-05-31,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-06-01,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-06-02,P001,Basmati Rice 5kg,Grocery,13,162.5
+2026-06-03,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-06-04,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-06-05,P001,Basmati Rice 5kg,Grocery,22,275.0
+2026-06-06,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-06-07,P001,Basmati Rice 5kg,Grocery,31,387.5
+2026-06-08,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-06-09,P001,Basmati Rice 5kg,Grocery,22,275.0
+2026-06-10,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-06-11,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-06-12,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-06-13,P001,Basmati Rice 5kg,Grocery,22,275.0
+2026-06-14,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-06-15,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-06-16,P001,Basmati Rice 5kg,Grocery,35,437.5
+2026-06-17,P001,Basmati Rice 5kg,Grocery,22,275.0
+2026-06-18,P001,Basmati Rice 5kg,Grocery,21,262.5
+2026-06-19,P001,Basmati Rice 5kg,Grocery,36,450.0
+2026-06-20,P001,Basmati Rice 5kg,Grocery,30,375.0
+2026-06-21,P001,Basmati Rice 5kg,Grocery,33,412.5
+2026-06-22,P001,Basmati Rice 5kg,Grocery,13,162.5
+2026-06-23,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-06-24,P001,Basmati Rice 5kg,Grocery,21,262.5
+2026-06-25,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-06-26,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-06-27,P001,Basmati Rice 5kg,Grocery,42,525.0
+2026-06-28,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-06-29,P001,Basmati Rice 5kg,Grocery,31,387.5
+2026-06-30,P001,Basmati Rice 5kg,Grocery,26,325.0
+2026-07-01,P001,Basmati Rice 5kg,Grocery,21,262.5
+2026-07-02,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-07-03,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-07-04,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-07-05,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-07-06,P001,Basmati Rice 5kg,Grocery,24,300.0
+2026-07-07,P001,Basmati Rice 5kg,Grocery,28,350.0
+2026-07-08,P001,Basmati Rice 5kg,Grocery,16,200.0
+2026-07-09,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-07-10,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-07-11,P001,Basmati Rice 5kg,Grocery,22,275.0
+2026-07-12,P001,Basmati Rice 5kg,Grocery,33,412.5
+2026-07-13,P001,Basmati Rice 5kg,Grocery,21,262.5
+2026-07-14,P001,Basmati Rice 5kg,Grocery,24,300.0
+2026-07-15,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-07-16,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-07-17,P001,Basmati Rice 5kg,Grocery,34,425.0
+2026-07-18,P001,Basmati Rice 5kg,Grocery,32,400.0
+2026-07-19,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-07-20,P001,Basmati Rice 5kg,Grocery,22,275.0
+2026-07-21,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-07-22,P001,Basmati Rice 5kg,Grocery,24,300.0
+2026-07-23,P001,Basmati Rice 5kg,Grocery,31,387.5
+2026-07-24,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-07-25,P001,Basmati Rice 5kg,Grocery,28,350.0
+2026-07-26,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-07-27,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-07-28,P001,Basmati Rice 5kg,Grocery,21,262.5
+2026-07-29,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-07-30,P001,Basmati Rice 5kg,Grocery,29,362.5
+2026-07-31,P001,Basmati Rice 5kg,Grocery,26,325.0
+2026-08-01,P001,Basmati Rice 5kg,Grocery,26,325.0
+2026-08-02,P001,Basmati Rice 5kg,Grocery,31,387.5
+2026-08-03,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-08-04,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-08-05,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-08-06,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-08-07,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-08-08,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-08-09,P001,Basmati Rice 5kg,Grocery,27,337.5
+2026-08-10,P001,Basmati Rice 5kg,Grocery,26,325.0
+2026-08-11,P001,Basmati Rice 5kg,Grocery,15,187.5
+2026-08-12,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-08-13,P001,Basmati Rice 5kg,Grocery,28,350.0
+2026-08-14,P001,Basmati Rice 5kg,Grocery,27,337.5
+2026-08-15,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-08-16,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-08-17,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-08-18,P001,Basmati Rice 5kg,Grocery,21,262.5
+2026-08-19,P001,Basmati Rice 5kg,Grocery,12,150.0
+2026-08-20,P001,Basmati Rice 5kg,Grocery,26,325.0
+2026-08-21,P001,Basmati Rice 5kg,Grocery,29,362.5
+2026-08-22,P001,Basmati Rice 5kg,Grocery,33,412.5
+2026-08-23,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-08-24,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-08-25,P001,Basmati Rice 5kg,Grocery,16,200.0
+2026-08-26,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-08-27,P001,Basmati Rice 5kg,Grocery,15,187.5
+2026-08-28,P001,Basmati Rice 5kg,Grocery,21,262.5
+2026-08-29,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-08-30,P001,Basmati Rice 5kg,Grocery,34,425.0
+2026-08-31,P001,Basmati Rice 5kg,Grocery,21,262.5
+2026-09-01,P001,Basmati Rice 5kg,Grocery,24,300.0
+2026-09-02,P001,Basmati Rice 5kg,Grocery,13,162.5
+2026-09-03,P001,Basmati Rice 5kg,Grocery,21,262.5
+2026-09-04,P001,Basmati Rice 5kg,Grocery,22,275.0
+2026-09-05,P001,Basmati Rice 5kg,Grocery,28,350.0
+2026-09-06,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-09-07,P001,Basmati Rice 5kg,Grocery,26,325.0
+2026-09-08,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-09-09,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-09-10,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-09-11,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-09-12,P001,Basmati Rice 5kg,Grocery,38,475.0
+2026-09-13,P001,Basmati Rice 5kg,Grocery,30,375.0
+2026-09-14,P001,Basmati Rice 5kg,Grocery,15,187.5
+2026-09-15,P001,Basmati Rice 5kg,Grocery,24,300.0
+2026-09-16,P001,Basmati Rice 5kg,Grocery,28,350.0
+2026-09-17,P001,Basmati Rice 5kg,Grocery,24,300.0
+2026-09-18,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-09-19,P001,Basmati Rice 5kg,Grocery,41,512.5
+2026-09-20,P001,Basmati Rice 5kg,Grocery,24,300.0
+2026-09-21,P001,Basmati Rice 5kg,Grocery,16,200.0
+2026-09-22,P001,Basmati Rice 5kg,Grocery,24,300.0
+2026-09-23,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-09-24,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-09-25,P001,Basmati Rice 5kg,Grocery,28,350.0
+2026-09-26,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-09-27,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-09-28,P001,Basmati Rice 5kg,Grocery,15,187.5
+2026-09-29,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-09-30,P001,Basmati Rice 5kg,Grocery,22,275.0
+2026-10-01,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-10-02,P001,Basmati Rice 5kg,Grocery,19,237.5
+2026-10-03,P001,Basmati Rice 5kg,Grocery,31,387.5
+2026-10-04,P001,Basmati Rice 5kg,Grocery,24,300.0
+2026-10-05,P001,Basmati Rice 5kg,Grocery,14,175.0
+2026-10-06,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-10-07,P001,Basmati Rice 5kg,Grocery,27,337.5
+2026-10-08,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-10-09,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-10-10,P001,Basmati Rice 5kg,Grocery,37,462.5
+2026-10-11,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-10-12,P001,Basmati Rice 5kg,Grocery,18,225.0
+2026-10-13,P001,Basmati Rice 5kg,Grocery,14,175.0
+2026-10-14,P001,Basmati Rice 5kg,Grocery,24,300.0
+2026-10-15,P001,Basmati Rice 5kg,Grocery,27,337.5
+2026-10-16,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-10-17,P001,Basmati Rice 5kg,Grocery,31,387.5
+2026-10-18,P001,Basmati Rice 5kg,Grocery,28,350.0
+2026-10-19,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-10-20,P001,Basmati Rice 5kg,Grocery,23,287.5
+2026-10-21,P001,Basmati Rice 5kg,Grocery,14,175.0
+2026-10-22,P001,Basmati Rice 5kg,Grocery,21,262.5
+2026-10-23,P001,Basmati Rice 5kg,Grocery,24,300.0
+2026-10-24,P001,Basmati Rice 5kg,Grocery,22,275.0
+2026-10-25,P001,Basmati Rice 5kg,Grocery,27,337.5
+2026-10-26,P001,Basmati Rice 5kg,Grocery,17,212.5
+2026-10-27,P001,Basmati Rice 5kg,Grocery,12,150.0
+2026-10-28,P001,Basmati Rice 5kg,Grocery,26,325.0
+2026-10-29,P001,Basmati Rice 5kg,Grocery,25,312.5
+2026-10-30,P001,Basmati Rice 5kg,Grocery,20,250.0
+2026-10-31,P001,Basmati Rice 5kg,Grocery,24,300.0
+2025-01-01,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-01-02,P002,Cooking Oil 1L,Grocery,33,138.6
+2025-01-03,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-01-04,P002,Cooking Oil 1L,Grocery,34,142.8
+2025-01-05,P002,Cooking Oil 1L,Grocery,46,193.2
+2025-01-06,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-01-07,P002,Cooking Oil 1L,Grocery,33,138.6
+2025-01-08,P002,Cooking Oil 1L,Grocery,35,147.0
+2025-01-09,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-01-10,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-01-11,P002,Cooking Oil 1L,Grocery,40,168.0
+2025-01-12,P002,Cooking Oil 1L,Grocery,38,159.6
+2025-01-13,P002,Cooking Oil 1L,Grocery,26,109.2
+2025-01-14,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-01-15,P002,Cooking Oil 1L,Grocery,35,147.0
+2025-01-16,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-01-17,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-01-18,P002,Cooking Oil 1L,Grocery,31,130.2
+2025-01-19,P002,Cooking Oil 1L,Grocery,25,105.0
+2025-01-20,P002,Cooking Oil 1L,Grocery,20,84.0
+2025-01-21,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-01-22,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-01-23,P002,Cooking Oil 1L,Grocery,31,130.2
+2025-01-24,P002,Cooking Oil 1L,Grocery,36,151.2
+2025-01-25,P002,Cooking Oil 1L,Grocery,34,142.8
+2025-01-26,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-01-27,P002,Cooking Oil 1L,Grocery,22,92.4
+2025-01-28,P002,Cooking Oil 1L,Grocery,23,96.6
+2025-01-29,P002,Cooking Oil 1L,Grocery,25,105.0
+2025-01-30,P002,Cooking Oil 1L,Grocery,36,151.2
+2025-01-31,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-02-01,P002,Cooking Oil 1L,Grocery,31,130.2
+2025-02-02,P002,Cooking Oil 1L,Grocery,43,180.6
+2025-02-03,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-02-04,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-02-05,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-02-06,P002,Cooking Oil 1L,Grocery,22,92.4
+2025-02-07,P002,Cooking Oil 1L,Grocery,35,147.0
+2025-02-08,P002,Cooking Oil 1L,Grocery,26,109.2
+2025-02-09,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-02-10,P002,Cooking Oil 1L,Grocery,22,92.4
+2025-02-11,P002,Cooking Oil 1L,Grocery,31,130.2
+2025-02-12,P002,Cooking Oil 1L,Grocery,34,142.8
+2025-02-13,P002,Cooking Oil 1L,Grocery,34,142.8
+2025-02-14,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-02-15,P002,Cooking Oil 1L,Grocery,48,201.6
+2025-02-16,P002,Cooking Oil 1L,Grocery,34,142.8
+2025-02-17,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-02-18,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-02-19,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-02-20,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-02-21,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-02-22,P002,Cooking Oil 1L,Grocery,31,130.2
+2025-02-23,P002,Cooking Oil 1L,Grocery,39,163.8
+2025-02-24,P002,Cooking Oil 1L,Grocery,21,88.2
+2025-02-25,P002,Cooking Oil 1L,Grocery,24,100.8
+2025-02-26,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-02-27,P002,Cooking Oil 1L,Grocery,25,105.0
+2025-02-28,P002,Cooking Oil 1L,Grocery,33,138.6
+2025-03-01,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-03-02,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-03-03,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-03-04,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-03-05,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-03-06,P002,Cooking Oil 1L,Grocery,26,109.2
+2025-03-07,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-03-08,P002,Cooking Oil 1L,Grocery,38,159.6
+2025-03-09,P002,Cooking Oil 1L,Grocery,34,142.8
+2025-03-10,P002,Cooking Oil 1L,Grocery,25,105.0
+2025-03-11,P002,Cooking Oil 1L,Grocery,25,105.0
+2025-03-12,P002,Cooking Oil 1L,Grocery,21,88.2
+2025-03-13,P002,Cooking Oil 1L,Grocery,36,151.2
+2025-03-14,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-03-15,P002,Cooking Oil 1L,Grocery,38,159.6
+2025-03-16,P002,Cooking Oil 1L,Grocery,31,130.2
+2025-03-17,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-03-18,P002,Cooking Oil 1L,Grocery,17,71.4
+2025-03-19,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-03-20,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-03-21,P002,Cooking Oil 1L,Grocery,35,147.0
+2025-03-22,P002,Cooking Oil 1L,Grocery,36,151.2
+2025-03-23,P002,Cooking Oil 1L,Grocery,44,184.8
+2025-03-24,P002,Cooking Oil 1L,Grocery,21,88.2
+2025-03-25,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-03-26,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-03-27,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-03-28,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-03-29,P002,Cooking Oil 1L,Grocery,35,147.0
+2025-03-30,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-03-31,P002,Cooking Oil 1L,Grocery,31,130.2
+2025-04-01,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-04-02,P002,Cooking Oil 1L,Grocery,24,100.8
+2025-04-03,P002,Cooking Oil 1L,Grocery,25,105.0
+2025-04-04,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-04-05,P002,Cooking Oil 1L,Grocery,52,218.4
+2025-04-06,P002,Cooking Oil 1L,Grocery,36,151.2
+2025-04-07,P002,Cooking Oil 1L,Grocery,34,142.8
+2025-04-08,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-04-09,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-04-10,P002,Cooking Oil 1L,Grocery,34,142.8
+2025-04-11,P002,Cooking Oil 1L,Grocery,33,138.6
+2025-04-12,P002,Cooking Oil 1L,Grocery,42,176.4
+2025-04-13,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-04-14,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-04-15,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-04-16,P002,Cooking Oil 1L,Grocery,36,151.2
+2025-04-17,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-04-18,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-04-19,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-04-20,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-04-21,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-04-22,P002,Cooking Oil 1L,Grocery,25,105.0
+2025-04-23,P002,Cooking Oil 1L,Grocery,35,147.0
+2025-04-24,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-04-25,P002,Cooking Oil 1L,Grocery,47,197.4
+2025-04-26,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-04-27,P002,Cooking Oil 1L,Grocery,35,147.0
+2025-04-28,P002,Cooking Oil 1L,Grocery,21,88.2
+2025-04-29,P002,Cooking Oil 1L,Grocery,16,67.2
+2025-04-30,P002,Cooking Oil 1L,Grocery,22,92.4
+2025-05-01,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-05-02,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-05-03,P002,Cooking Oil 1L,Grocery,41,172.2
+2025-05-04,P002,Cooking Oil 1L,Grocery,38,159.6
+2025-05-05,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-05-06,P002,Cooking Oil 1L,Grocery,34,142.8
+2025-05-07,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-05-08,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-05-09,P002,Cooking Oil 1L,Grocery,25,105.0
+2025-05-10,P002,Cooking Oil 1L,Grocery,51,214.2
+2025-05-11,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-05-12,P002,Cooking Oil 1L,Grocery,24,100.8
+2025-05-13,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-05-14,P002,Cooking Oil 1L,Grocery,23,96.6
+2025-05-15,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-05-16,P002,Cooking Oil 1L,Grocery,31,130.2
+2025-05-17,P002,Cooking Oil 1L,Grocery,31,130.2
+2025-05-18,P002,Cooking Oil 1L,Grocery,48,201.6
+2025-05-19,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-05-20,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-05-21,P002,Cooking Oil 1L,Grocery,25,105.0
+2025-05-22,P002,Cooking Oil 1L,Grocery,38,159.6
+2025-05-23,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-05-24,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-05-25,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-05-26,P002,Cooking Oil 1L,Grocery,26,109.2
+2025-05-27,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-05-28,P002,Cooking Oil 1L,Grocery,33,138.6
+2025-05-29,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-05-30,P002,Cooking Oil 1L,Grocery,38,159.6
+2025-05-31,P002,Cooking Oil 1L,Grocery,36,151.2
+2025-06-01,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-06-02,P002,Cooking Oil 1L,Grocery,36,151.2
+2025-06-03,P002,Cooking Oil 1L,Grocery,21,88.2
+2025-06-04,P002,Cooking Oil 1L,Grocery,34,142.8
+2025-06-05,P002,Cooking Oil 1L,Grocery,33,138.6
+2025-06-06,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-06-07,P002,Cooking Oil 1L,Grocery,40,168.0
+2025-06-08,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-06-09,P002,Cooking Oil 1L,Grocery,24,100.8
+2025-06-10,P002,Cooking Oil 1L,Grocery,21,88.2
+2025-06-11,P002,Cooking Oil 1L,Grocery,26,109.2
+2025-06-12,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-06-13,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-06-14,P002,Cooking Oil 1L,Grocery,36,151.2
+2025-06-15,P002,Cooking Oil 1L,Grocery,26,109.2
+2025-06-16,P002,Cooking Oil 1L,Grocery,23,96.6
+2025-06-17,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-06-18,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-06-19,P002,Cooking Oil 1L,Grocery,40,168.0
+2025-06-20,P002,Cooking Oil 1L,Grocery,40,168.0
+2025-06-21,P002,Cooking Oil 1L,Grocery,42,176.4
+2025-06-22,P002,Cooking Oil 1L,Grocery,41,172.2
+2025-06-23,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-06-24,P002,Cooking Oil 1L,Grocery,21,88.2
+2025-06-25,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-06-26,P002,Cooking Oil 1L,Grocery,31,130.2
+2025-06-27,P002,Cooking Oil 1L,Grocery,33,138.6
+2025-06-28,P002,Cooking Oil 1L,Grocery,48,201.6
+2025-06-29,P002,Cooking Oil 1L,Grocery,45,189.0
+2025-06-30,P002,Cooking Oil 1L,Grocery,26,109.2
+2025-07-01,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-07-02,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-07-03,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-07-04,P002,Cooking Oil 1L,Grocery,33,138.6
+2025-07-05,P002,Cooking Oil 1L,Grocery,47,197.4
+2025-07-06,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-07-07,P002,Cooking Oil 1L,Grocery,34,142.8
+2025-07-08,P002,Cooking Oil 1L,Grocery,21,88.2
+2025-07-09,P002,Cooking Oil 1L,Grocery,34,142.8
+2025-07-10,P002,Cooking Oil 1L,Grocery,33,138.6
+2025-07-11,P002,Cooking Oil 1L,Grocery,24,100.8
+2025-07-12,P002,Cooking Oil 1L,Grocery,35,147.0
+2025-07-13,P002,Cooking Oil 1L,Grocery,45,189.0
+2025-07-14,P002,Cooking Oil 1L,Grocery,26,109.2
+2025-07-15,P002,Cooking Oil 1L,Grocery,33,138.6
+2025-07-16,P002,Cooking Oil 1L,Grocery,24,100.8
+2025-07-17,P002,Cooking Oil 1L,Grocery,39,163.8
+2025-07-18,P002,Cooking Oil 1L,Grocery,45,189.0
+2025-07-19,P002,Cooking Oil 1L,Grocery,31,130.2
+2025-07-20,P002,Cooking Oil 1L,Grocery,50,210.0
+2025-07-21,P002,Cooking Oil 1L,Grocery,26,109.2
+2025-07-22,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-07-23,P002,Cooking Oil 1L,Grocery,38,159.6
+2025-07-24,P002,Cooking Oil 1L,Grocery,35,147.0
+2025-07-25,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-07-26,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-07-27,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-07-28,P002,Cooking Oil 1L,Grocery,26,109.2
+2025-07-29,P002,Cooking Oil 1L,Grocery,26,109.2
+2025-07-30,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-07-31,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-08-01,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-08-02,P002,Cooking Oil 1L,Grocery,38,159.6
+2025-08-03,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-08-04,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-08-05,P002,Cooking Oil 1L,Grocery,44,184.8
+2025-08-06,P002,Cooking Oil 1L,Grocery,39,163.8
+2025-08-07,P002,Cooking Oil 1L,Grocery,20,84.0
+2025-08-08,P002,Cooking Oil 1L,Grocery,34,142.8
+2025-08-09,P002,Cooking Oil 1L,Grocery,41,172.2
+2025-08-10,P002,Cooking Oil 1L,Grocery,41,172.2
+2025-08-11,P002,Cooking Oil 1L,Grocery,31,130.2
+2025-08-12,P002,Cooking Oil 1L,Grocery,33,138.6
+2025-08-13,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-08-14,P002,Cooking Oil 1L,Grocery,33,138.6
+2025-08-15,P002,Cooking Oil 1L,Grocery,42,176.4
+2025-08-16,P002,Cooking Oil 1L,Grocery,38,159.6
+2025-08-17,P002,Cooking Oil 1L,Grocery,33,138.6
+2025-08-18,P002,Cooking Oil 1L,Grocery,23,96.6
+2025-08-19,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-08-20,P002,Cooking Oil 1L,Grocery,25,105.0
+2025-08-21,P002,Cooking Oil 1L,Grocery,33,138.6
+2025-08-22,P002,Cooking Oil 1L,Grocery,31,130.2
+2025-08-23,P002,Cooking Oil 1L,Grocery,44,184.8
+2025-08-24,P002,Cooking Oil 1L,Grocery,36,151.2
+2025-08-25,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-08-26,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-08-27,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-08-28,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-08-29,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-08-30,P002,Cooking Oil 1L,Grocery,33,138.6
+2025-08-31,P002,Cooking Oil 1L,Grocery,36,151.2
+2025-09-01,P002,Cooking Oil 1L,Grocery,13,54.6
+2025-09-02,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-09-03,P002,Cooking Oil 1L,Grocery,25,105.0
+2025-09-04,P002,Cooking Oil 1L,Grocery,33,138.6
+2025-09-05,P002,Cooking Oil 1L,Grocery,36,151.2
+2025-09-06,P002,Cooking Oil 1L,Grocery,46,193.2
+2025-09-07,P002,Cooking Oil 1L,Grocery,35,147.0
+2025-09-08,P002,Cooking Oil 1L,Grocery,35,147.0
+2025-09-09,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-09-10,P002,Cooking Oil 1L,Grocery,24,100.8
+2025-09-11,P002,Cooking Oil 1L,Grocery,35,147.0
+2025-09-12,P002,Cooking Oil 1L,Grocery,39,163.8
+2025-09-13,P002,Cooking Oil 1L,Grocery,47,197.4
+2025-09-14,P002,Cooking Oil 1L,Grocery,26,109.2
+2025-09-15,P002,Cooking Oil 1L,Grocery,24,100.8
+2025-09-16,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-09-17,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-09-18,P002,Cooking Oil 1L,Grocery,38,159.6
+2025-09-19,P002,Cooking Oil 1L,Grocery,34,142.8
+2025-09-20,P002,Cooking Oil 1L,Grocery,42,176.4
+2025-09-21,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-09-22,P002,Cooking Oil 1L,Grocery,26,109.2
+2025-09-23,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-09-24,P002,Cooking Oil 1L,Grocery,26,109.2
+2025-09-25,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-09-26,P002,Cooking Oil 1L,Grocery,42,176.4
+2025-09-27,P002,Cooking Oil 1L,Grocery,31,130.2
+2025-09-28,P002,Cooking Oil 1L,Grocery,43,180.6
+2025-09-29,P002,Cooking Oil 1L,Grocery,22,92.4
+2025-09-30,P002,Cooking Oil 1L,Grocery,33,138.6
+2025-10-01,P002,Cooking Oil 1L,Grocery,31,130.2
+2025-10-02,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-10-03,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-10-04,P002,Cooking Oil 1L,Grocery,31,130.2
+2025-10-05,P002,Cooking Oil 1L,Grocery,38,159.6
+2025-10-06,P002,Cooking Oil 1L,Grocery,33,138.6
+2025-10-07,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-10-08,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-10-09,P002,Cooking Oil 1L,Grocery,30,126.0
+2025-10-10,P002,Cooking Oil 1L,Grocery,34,142.8
+2025-10-11,P002,Cooking Oil 1L,Grocery,34,142.8
+2025-10-12,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-10-13,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-10-14,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-10-15,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-10-16,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-10-17,P002,Cooking Oil 1L,Grocery,36,151.2
+2025-10-18,P002,Cooking Oil 1L,Grocery,40,168.0
+2025-10-19,P002,Cooking Oil 1L,Grocery,35,147.0
+2025-10-20,P002,Cooking Oil 1L,Grocery,23,96.6
+2025-10-21,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-10-22,P002,Cooking Oil 1L,Grocery,17,71.4
+2025-10-23,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-10-24,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-10-25,P002,Cooking Oil 1L,Grocery,41,172.2
+2025-10-26,P002,Cooking Oil 1L,Grocery,38,159.6
+2025-10-27,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-10-28,P002,Cooking Oil 1L,Grocery,25,105.0
+2025-10-29,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-10-30,P002,Cooking Oil 1L,Grocery,22,92.4
+2025-10-31,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-11-01,P002,Cooking Oil 1L,Grocery,45,189.0
+2025-11-02,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-11-03,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-11-04,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-11-05,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-11-06,P002,Cooking Oil 1L,Grocery,24,100.8
+2025-11-07,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-11-08,P002,Cooking Oil 1L,Grocery,39,163.8
+2025-11-09,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-11-10,P002,Cooking Oil 1L,Grocery,33,138.6
+2025-11-11,P002,Cooking Oil 1L,Grocery,21,88.2
+2025-11-12,P002,Cooking Oil 1L,Grocery,43,180.6
+2025-11-13,P002,Cooking Oil 1L,Grocery,39,163.8
+2025-11-14,P002,Cooking Oil 1L,Grocery,35,147.0
+2025-11-15,P002,Cooking Oil 1L,Grocery,45,189.0
+2025-11-16,P002,Cooking Oil 1L,Grocery,31,130.2
+2025-11-17,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-11-18,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-11-19,P002,Cooking Oil 1L,Grocery,22,92.4
+2025-11-20,P002,Cooking Oil 1L,Grocery,26,109.2
+2025-11-21,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-11-22,P002,Cooking Oil 1L,Grocery,39,163.8
+2025-11-23,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-11-24,P002,Cooking Oil 1L,Grocery,25,105.0
+2025-11-25,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-11-26,P002,Cooking Oil 1L,Grocery,35,147.0
+2025-11-27,P002,Cooking Oil 1L,Grocery,33,138.6
+2025-11-28,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-11-29,P002,Cooking Oil 1L,Grocery,44,184.8
+2025-11-30,P002,Cooking Oil 1L,Grocery,35,147.0
+2025-12-01,P002,Cooking Oil 1L,Grocery,25,105.0
+2025-12-02,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-12-03,P002,Cooking Oil 1L,Grocery,45,189.0
+2025-12-04,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-12-05,P002,Cooking Oil 1L,Grocery,34,142.8
+2025-12-06,P002,Cooking Oil 1L,Grocery,34,142.8
+2025-12-07,P002,Cooking Oil 1L,Grocery,34,142.8
+2025-12-08,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-12-09,P002,Cooking Oil 1L,Grocery,32,134.4
+2025-12-10,P002,Cooking Oil 1L,Grocery,31,130.2
+2025-12-11,P002,Cooking Oil 1L,Grocery,17,71.4
+2025-12-12,P002,Cooking Oil 1L,Grocery,38,159.6
+2025-12-13,P002,Cooking Oil 1L,Grocery,39,163.8
+2025-12-14,P002,Cooking Oil 1L,Grocery,25,105.0
+2025-12-15,P002,Cooking Oil 1L,Grocery,25,105.0
+2025-12-16,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-12-17,P002,Cooking Oil 1L,Grocery,31,130.2
+2025-12-18,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-12-19,P002,Cooking Oil 1L,Grocery,24,100.8
+2025-12-20,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-12-21,P002,Cooking Oil 1L,Grocery,34,142.8
+2025-12-22,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-12-23,P002,Cooking Oil 1L,Grocery,31,130.2
+2025-12-24,P002,Cooking Oil 1L,Grocery,29,121.8
+2025-12-25,P002,Cooking Oil 1L,Grocery,27,113.4
+2025-12-26,P002,Cooking Oil 1L,Grocery,28,117.6
+2025-12-27,P002,Cooking Oil 1L,Grocery,39,163.8
+2025-12-28,P002,Cooking Oil 1L,Grocery,36,151.2
+2025-12-29,P002,Cooking Oil 1L,Grocery,24,100.8
+2025-12-30,P002,Cooking Oil 1L,Grocery,19,79.8
+2025-12-31,P002,Cooking Oil 1L,Grocery,37,155.4
+2026-01-01,P002,Cooking Oil 1L,Grocery,31,130.2
+2026-01-02,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-01-03,P002,Cooking Oil 1L,Grocery,45,189.0
+2026-01-04,P002,Cooking Oil 1L,Grocery,39,163.8
+2026-01-05,P002,Cooking Oil 1L,Grocery,29,121.8
+2026-01-06,P002,Cooking Oil 1L,Grocery,25,105.0
+2026-01-07,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-01-08,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-01-09,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-01-10,P002,Cooking Oil 1L,Grocery,36,151.2
+2026-01-11,P002,Cooking Oil 1L,Grocery,26,109.2
+2026-01-12,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-01-13,P002,Cooking Oil 1L,Grocery,26,109.2
+2026-01-14,P002,Cooking Oil 1L,Grocery,29,121.8
+2026-01-15,P002,Cooking Oil 1L,Grocery,39,163.8
+2026-01-16,P002,Cooking Oil 1L,Grocery,35,147.0
+2026-01-17,P002,Cooking Oil 1L,Grocery,40,168.0
+2026-01-18,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-01-19,P002,Cooking Oil 1L,Grocery,29,121.8
+2026-01-20,P002,Cooking Oil 1L,Grocery,28,117.6
+2026-01-21,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-01-22,P002,Cooking Oil 1L,Grocery,24,100.8
+2026-01-23,P002,Cooking Oil 1L,Grocery,30,126.0
+2026-01-24,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-01-25,P002,Cooking Oil 1L,Grocery,31,130.2
+2026-01-26,P002,Cooking Oil 1L,Grocery,39,163.8
+2026-01-27,P002,Cooking Oil 1L,Grocery,35,147.0
+2026-01-28,P002,Cooking Oil 1L,Grocery,35,147.0
+2026-01-29,P002,Cooking Oil 1L,Grocery,29,121.8
+2026-01-30,P002,Cooking Oil 1L,Grocery,37,155.4
+2026-01-31,P002,Cooking Oil 1L,Grocery,36,151.2
+2026-02-01,P002,Cooking Oil 1L,Grocery,39,163.8
+2026-02-02,P002,Cooking Oil 1L,Grocery,35,147.0
+2026-02-03,P002,Cooking Oil 1L,Grocery,22,92.4
+2026-02-04,P002,Cooking Oil 1L,Grocery,46,193.2
+2026-02-05,P002,Cooking Oil 1L,Grocery,26,109.2
+2026-02-06,P002,Cooking Oil 1L,Grocery,41,172.2
+2026-02-07,P002,Cooking Oil 1L,Grocery,39,163.8
+2026-02-08,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-02-09,P002,Cooking Oil 1L,Grocery,22,92.4
+2026-02-10,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-02-11,P002,Cooking Oil 1L,Grocery,28,117.6
+2026-02-12,P002,Cooking Oil 1L,Grocery,32,134.4
+2026-02-13,P002,Cooking Oil 1L,Grocery,30,126.0
+2026-02-14,P002,Cooking Oil 1L,Grocery,32,134.4
+2026-02-15,P002,Cooking Oil 1L,Grocery,39,163.8
+2026-02-16,P002,Cooking Oil 1L,Grocery,22,92.4
+2026-02-17,P002,Cooking Oil 1L,Grocery,26,109.2
+2026-02-18,P002,Cooking Oil 1L,Grocery,24,100.8
+2026-02-19,P002,Cooking Oil 1L,Grocery,31,130.2
+2026-02-20,P002,Cooking Oil 1L,Grocery,29,121.8
+2026-02-21,P002,Cooking Oil 1L,Grocery,46,193.2
+2026-02-22,P002,Cooking Oil 1L,Grocery,44,184.8
+2026-02-23,P002,Cooking Oil 1L,Grocery,35,147.0
+2026-02-24,P002,Cooking Oil 1L,Grocery,31,130.2
+2026-02-25,P002,Cooking Oil 1L,Grocery,21,88.2
+2026-02-26,P002,Cooking Oil 1L,Grocery,30,126.0
+2026-02-27,P002,Cooking Oil 1L,Grocery,43,180.6
+2026-02-28,P002,Cooking Oil 1L,Grocery,44,184.8
+2026-03-01,P002,Cooking Oil 1L,Grocery,38,159.6
+2026-03-02,P002,Cooking Oil 1L,Grocery,24,100.8
+2026-03-03,P002,Cooking Oil 1L,Grocery,21,88.2
+2026-03-04,P002,Cooking Oil 1L,Grocery,32,134.4
+2026-03-05,P002,Cooking Oil 1L,Grocery,26,109.2
+2026-03-06,P002,Cooking Oil 1L,Grocery,38,159.6
+2026-03-07,P002,Cooking Oil 1L,Grocery,51,214.2
+2026-03-08,P002,Cooking Oil 1L,Grocery,43,180.6
+2026-03-09,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-03-10,P002,Cooking Oil 1L,Grocery,31,130.2
+2026-03-11,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-03-12,P002,Cooking Oil 1L,Grocery,20,84.0
+2026-03-13,P002,Cooking Oil 1L,Grocery,26,109.2
+2026-03-14,P002,Cooking Oil 1L,Grocery,36,151.2
+2026-03-15,P002,Cooking Oil 1L,Grocery,30,126.0
+2026-03-16,P002,Cooking Oil 1L,Grocery,31,130.2
+2026-03-17,P002,Cooking Oil 1L,Grocery,25,105.0
+2026-03-18,P002,Cooking Oil 1L,Grocery,29,121.8
+2026-03-19,P002,Cooking Oil 1L,Grocery,28,117.6
+2026-03-20,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-03-21,P002,Cooking Oil 1L,Grocery,46,193.2
+2026-03-22,P002,Cooking Oil 1L,Grocery,31,130.2
+2026-03-23,P002,Cooking Oil 1L,Grocery,28,117.6
+2026-03-24,P002,Cooking Oil 1L,Grocery,32,134.4
+2026-03-25,P002,Cooking Oil 1L,Grocery,32,134.4
+2026-03-26,P002,Cooking Oil 1L,Grocery,29,121.8
+2026-03-27,P002,Cooking Oil 1L,Grocery,40,168.0
+2026-03-28,P002,Cooking Oil 1L,Grocery,38,159.6
+2026-03-29,P002,Cooking Oil 1L,Grocery,31,130.2
+2026-03-30,P002,Cooking Oil 1L,Grocery,24,100.8
+2026-03-31,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-04-01,P002,Cooking Oil 1L,Grocery,28,117.6
+2026-04-02,P002,Cooking Oil 1L,Grocery,38,159.6
+2026-04-03,P002,Cooking Oil 1L,Grocery,38,159.6
+2026-04-04,P002,Cooking Oil 1L,Grocery,45,189.0
+2026-04-05,P002,Cooking Oil 1L,Grocery,35,147.0
+2026-04-06,P002,Cooking Oil 1L,Grocery,26,109.2
+2026-04-07,P002,Cooking Oil 1L,Grocery,28,117.6
+2026-04-08,P002,Cooking Oil 1L,Grocery,29,121.8
+2026-04-09,P002,Cooking Oil 1L,Grocery,42,176.4
+2026-04-10,P002,Cooking Oil 1L,Grocery,37,155.4
+2026-04-11,P002,Cooking Oil 1L,Grocery,31,130.2
+2026-04-12,P002,Cooking Oil 1L,Grocery,32,134.4
+2026-04-13,P002,Cooking Oil 1L,Grocery,29,121.8
+2026-04-14,P002,Cooking Oil 1L,Grocery,23,96.6
+2026-04-15,P002,Cooking Oil 1L,Grocery,31,130.2
+2026-04-16,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-04-17,P002,Cooking Oil 1L,Grocery,26,109.2
+2026-04-18,P002,Cooking Oil 1L,Grocery,42,176.4
+2026-04-19,P002,Cooking Oil 1L,Grocery,57,239.4
+2026-04-20,P002,Cooking Oil 1L,Grocery,31,130.2
+2026-04-21,P002,Cooking Oil 1L,Grocery,28,117.6
+2026-04-22,P002,Cooking Oil 1L,Grocery,28,117.6
+2026-04-23,P002,Cooking Oil 1L,Grocery,49,205.8
+2026-04-24,P002,Cooking Oil 1L,Grocery,46,193.2
+2026-04-25,P002,Cooking Oil 1L,Grocery,44,184.8
+2026-04-26,P002,Cooking Oil 1L,Grocery,38,159.6
+2026-04-27,P002,Cooking Oil 1L,Grocery,28,117.6
+2026-04-28,P002,Cooking Oil 1L,Grocery,25,105.0
+2026-04-29,P002,Cooking Oil 1L,Grocery,24,100.8
+2026-04-30,P002,Cooking Oil 1L,Grocery,21,88.2
+2026-05-01,P002,Cooking Oil 1L,Grocery,39,163.8
+2026-05-02,P002,Cooking Oil 1L,Grocery,38,159.6
+2026-05-03,P002,Cooking Oil 1L,Grocery,39,163.8
+2026-05-04,P002,Cooking Oil 1L,Grocery,30,126.0
+2026-05-05,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-05-06,P002,Cooking Oil 1L,Grocery,28,117.6
+2026-05-07,P002,Cooking Oil 1L,Grocery,28,117.6
+2026-05-08,P002,Cooking Oil 1L,Grocery,42,176.4
+2026-05-09,P002,Cooking Oil 1L,Grocery,36,151.2
+2026-05-10,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-05-11,P002,Cooking Oil 1L,Grocery,23,96.6
+2026-05-12,P002,Cooking Oil 1L,Grocery,30,126.0
+2026-05-13,P002,Cooking Oil 1L,Grocery,24,100.8
+2026-05-14,P002,Cooking Oil 1L,Grocery,24,100.8
+2026-05-15,P002,Cooking Oil 1L,Grocery,31,130.2
+2026-05-16,P002,Cooking Oil 1L,Grocery,37,155.4
+2026-05-17,P002,Cooking Oil 1L,Grocery,39,163.8
+2026-05-18,P002,Cooking Oil 1L,Grocery,29,121.8
+2026-05-19,P002,Cooking Oil 1L,Grocery,30,126.0
+2026-05-20,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-05-21,P002,Cooking Oil 1L,Grocery,36,151.2
+2026-05-22,P002,Cooking Oil 1L,Grocery,38,159.6
+2026-05-23,P002,Cooking Oil 1L,Grocery,31,130.2
+2026-05-24,P002,Cooking Oil 1L,Grocery,26,109.2
+2026-05-25,P002,Cooking Oil 1L,Grocery,19,79.8
+2026-05-26,P002,Cooking Oil 1L,Grocery,24,100.8
+2026-05-27,P002,Cooking Oil 1L,Grocery,36,151.2
+2026-05-28,P002,Cooking Oil 1L,Grocery,29,121.8
+2026-05-29,P002,Cooking Oil 1L,Grocery,37,155.4
+2026-05-30,P002,Cooking Oil 1L,Grocery,44,184.8
+2026-05-31,P002,Cooking Oil 1L,Grocery,44,184.8
+2026-06-01,P002,Cooking Oil 1L,Grocery,25,105.0
+2026-06-02,P002,Cooking Oil 1L,Grocery,21,88.2
+2026-06-03,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-06-04,P002,Cooking Oil 1L,Grocery,23,96.6
+2026-06-05,P002,Cooking Oil 1L,Grocery,32,134.4
+2026-06-06,P002,Cooking Oil 1L,Grocery,46,193.2
+2026-06-07,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-06-08,P002,Cooking Oil 1L,Grocery,41,172.2
+2026-06-09,P002,Cooking Oil 1L,Grocery,27,113.4
+2026-06-10,P002,Cooking Oil 1L,Grocery,29,121.8
+2026-06-11,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-06-12,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-06-13,P002,Cooking Oil 1L,Grocery,37,155.4
+2026-06-14,P002,Cooking Oil 1L,Grocery,40,168.0
+2026-06-15,P002,Cooking Oil 1L,Grocery,35,147.0
+2026-06-16,P002,Cooking Oil 1L,Grocery,26,109.2
+2026-06-17,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-06-18,P002,Cooking Oil 1L,Grocery,27,113.4
+2026-06-19,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-06-20,P002,Cooking Oil 1L,Grocery,47,197.4
+2026-06-21,P002,Cooking Oil 1L,Grocery,37,155.4
+2026-06-22,P002,Cooking Oil 1L,Grocery,39,163.8
+2026-06-23,P002,Cooking Oil 1L,Grocery,38,159.6
+2026-06-24,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-06-25,P002,Cooking Oil 1L,Grocery,35,147.0
+2026-06-26,P002,Cooking Oil 1L,Grocery,39,163.8
+2026-06-27,P002,Cooking Oil 1L,Grocery,36,151.2
+2026-06-28,P002,Cooking Oil 1L,Grocery,40,168.0
+2026-06-29,P002,Cooking Oil 1L,Grocery,28,117.6
+2026-06-30,P002,Cooking Oil 1L,Grocery,29,121.8
+2026-07-01,P002,Cooking Oil 1L,Grocery,36,151.2
+2026-07-02,P002,Cooking Oil 1L,Grocery,39,163.8
+2026-07-03,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-07-04,P002,Cooking Oil 1L,Grocery,44,184.8
+2026-07-05,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-07-06,P002,Cooking Oil 1L,Grocery,32,134.4
+2026-07-07,P002,Cooking Oil 1L,Grocery,35,147.0
+2026-07-08,P002,Cooking Oil 1L,Grocery,26,109.2
+2026-07-09,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-07-10,P002,Cooking Oil 1L,Grocery,36,151.2
+2026-07-11,P002,Cooking Oil 1L,Grocery,31,130.2
+2026-07-12,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-07-13,P002,Cooking Oil 1L,Grocery,43,180.6
+2026-07-14,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-07-15,P002,Cooking Oil 1L,Grocery,29,121.8
+2026-07-16,P002,Cooking Oil 1L,Grocery,30,126.0
+2026-07-17,P002,Cooking Oil 1L,Grocery,40,168.0
+2026-07-18,P002,Cooking Oil 1L,Grocery,41,172.2
+2026-07-19,P002,Cooking Oil 1L,Grocery,31,130.2
+2026-07-20,P002,Cooking Oil 1L,Grocery,26,109.2
+2026-07-21,P002,Cooking Oil 1L,Grocery,24,100.8
+2026-07-22,P002,Cooking Oil 1L,Grocery,29,121.8
+2026-07-23,P002,Cooking Oil 1L,Grocery,27,113.4
+2026-07-24,P002,Cooking Oil 1L,Grocery,37,155.4
+2026-07-25,P002,Cooking Oil 1L,Grocery,40,168.0
+2026-07-26,P002,Cooking Oil 1L,Grocery,29,121.8
+2026-07-27,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-07-28,P002,Cooking Oil 1L,Grocery,37,155.4
+2026-07-29,P002,Cooking Oil 1L,Grocery,37,155.4
+2026-07-30,P002,Cooking Oil 1L,Grocery,30,126.0
+2026-07-31,P002,Cooking Oil 1L,Grocery,43,180.6
+2026-08-01,P002,Cooking Oil 1L,Grocery,46,193.2
+2026-08-02,P002,Cooking Oil 1L,Grocery,46,193.2
+2026-08-03,P002,Cooking Oil 1L,Grocery,27,113.4
+2026-08-04,P002,Cooking Oil 1L,Grocery,25,105.0
+2026-08-05,P002,Cooking Oil 1L,Grocery,21,88.2
+2026-08-06,P002,Cooking Oil 1L,Grocery,43,180.6
+2026-08-07,P002,Cooking Oil 1L,Grocery,29,121.8
+2026-08-08,P002,Cooking Oil 1L,Grocery,43,180.6
+2026-08-09,P002,Cooking Oil 1L,Grocery,29,121.8
+2026-08-10,P002,Cooking Oil 1L,Grocery,20,84.0
+2026-08-11,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-08-12,P002,Cooking Oil 1L,Grocery,39,163.8
+2026-08-13,P002,Cooking Oil 1L,Grocery,44,184.8
+2026-08-14,P002,Cooking Oil 1L,Grocery,36,151.2
+2026-08-15,P002,Cooking Oil 1L,Grocery,28,117.6
+2026-08-16,P002,Cooking Oil 1L,Grocery,42,176.4
+2026-08-17,P002,Cooking Oil 1L,Grocery,23,96.6
+2026-08-18,P002,Cooking Oil 1L,Grocery,25,105.0
+2026-08-19,P002,Cooking Oil 1L,Grocery,32,134.4
+2026-08-20,P002,Cooking Oil 1L,Grocery,36,151.2
+2026-08-21,P002,Cooking Oil 1L,Grocery,37,155.4
+2026-08-22,P002,Cooking Oil 1L,Grocery,52,218.4
+2026-08-23,P002,Cooking Oil 1L,Grocery,49,205.8
+2026-08-24,P002,Cooking Oil 1L,Grocery,22,92.4
+2026-08-25,P002,Cooking Oil 1L,Grocery,28,117.6
+2026-08-26,P002,Cooking Oil 1L,Grocery,37,155.4
+2026-08-27,P002,Cooking Oil 1L,Grocery,26,109.2
+2026-08-28,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-08-29,P002,Cooking Oil 1L,Grocery,37,155.4
+2026-08-30,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-08-31,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-09-01,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-09-02,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-09-03,P002,Cooking Oil 1L,Grocery,32,134.4
+2026-09-04,P002,Cooking Oil 1L,Grocery,37,155.4
+2026-09-05,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-09-06,P002,Cooking Oil 1L,Grocery,52,218.4
+2026-09-07,P002,Cooking Oil 1L,Grocery,27,113.4
+2026-09-08,P002,Cooking Oil 1L,Grocery,39,163.8
+2026-09-09,P002,Cooking Oil 1L,Grocery,41,172.2
+2026-09-10,P002,Cooking Oil 1L,Grocery,25,105.0
+2026-09-11,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-09-12,P002,Cooking Oil 1L,Grocery,50,210.0
+2026-09-13,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-09-14,P002,Cooking Oil 1L,Grocery,21,88.2
+2026-09-15,P002,Cooking Oil 1L,Grocery,31,130.2
+2026-09-16,P002,Cooking Oil 1L,Grocery,22,92.4
+2026-09-17,P002,Cooking Oil 1L,Grocery,22,92.4
+2026-09-18,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-09-19,P002,Cooking Oil 1L,Grocery,35,147.0
+2026-09-20,P002,Cooking Oil 1L,Grocery,52,218.4
+2026-09-21,P002,Cooking Oil 1L,Grocery,43,180.6
+2026-09-22,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-09-23,P002,Cooking Oil 1L,Grocery,35,147.0
+2026-09-24,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-09-25,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-09-26,P002,Cooking Oil 1L,Grocery,44,184.8
+2026-09-27,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-09-28,P002,Cooking Oil 1L,Grocery,24,100.8
+2026-09-29,P002,Cooking Oil 1L,Grocery,32,134.4
+2026-09-30,P002,Cooking Oil 1L,Grocery,22,92.4
+2026-10-01,P002,Cooking Oil 1L,Grocery,30,126.0
+2026-10-02,P002,Cooking Oil 1L,Grocery,37,155.4
+2026-10-03,P002,Cooking Oil 1L,Grocery,46,193.2
+2026-10-04,P002,Cooking Oil 1L,Grocery,37,155.4
+2026-10-05,P002,Cooking Oil 1L,Grocery,41,172.2
+2026-10-06,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-10-07,P002,Cooking Oil 1L,Grocery,20,84.0
+2026-10-08,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-10-09,P002,Cooking Oil 1L,Grocery,47,197.4
+2026-10-10,P002,Cooking Oil 1L,Grocery,42,176.4
+2026-10-11,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-10-12,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-10-13,P002,Cooking Oil 1L,Grocery,21,88.2
+2026-10-14,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-10-15,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-10-16,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-10-17,P002,Cooking Oil 1L,Grocery,41,172.2
+2026-10-18,P002,Cooking Oil 1L,Grocery,50,210.0
+2026-10-19,P002,Cooking Oil 1L,Grocery,27,113.4
+2026-10-20,P002,Cooking Oil 1L,Grocery,30,126.0
+2026-10-21,P002,Cooking Oil 1L,Grocery,27,113.4
+2026-10-22,P002,Cooking Oil 1L,Grocery,30,126.0
+2026-10-23,P002,Cooking Oil 1L,Grocery,29,121.8
+2026-10-24,P002,Cooking Oil 1L,Grocery,41,172.2
+2026-10-25,P002,Cooking Oil 1L,Grocery,43,180.6
+2026-10-26,P002,Cooking Oil 1L,Grocery,34,142.8
+2026-10-27,P002,Cooking Oil 1L,Grocery,14,58.8
+2026-10-28,P002,Cooking Oil 1L,Grocery,31,130.2
+2026-10-29,P002,Cooking Oil 1L,Grocery,33,138.6
+2026-10-30,P002,Cooking Oil 1L,Grocery,39,163.8
+2026-10-31,P002,Cooking Oil 1L,Grocery,37,155.4
+2025-01-01,P003,Notebook A4,Stationery,19,34.2
+2025-01-02,P003,Notebook A4,Stationery,16,28.8
+2025-01-03,P003,Notebook A4,Stationery,23,41.4
+2025-01-04,P003,Notebook A4,Stationery,17,30.6
+2025-01-05,P003,Notebook A4,Stationery,28,50.4
+2025-01-06,P003,Notebook A4,Stationery,22,39.6
+2025-01-07,P003,Notebook A4,Stationery,17,30.6
+2025-01-08,P003,Notebook A4,Stationery,15,27.0
+2025-01-09,P003,Notebook A4,Stationery,26,46.8
+2025-01-10,P003,Notebook A4,Stationery,16,28.8
+2025-01-11,P003,Notebook A4,Stationery,24,43.2
+2025-01-12,P003,Notebook A4,Stationery,21,37.8
+2025-01-13,P003,Notebook A4,Stationery,12,21.6
+2025-01-14,P003,Notebook A4,Stationery,31,55.8
+2025-01-15,P003,Notebook A4,Stationery,10,18.0
+2025-01-16,P003,Notebook A4,Stationery,21,37.8
+2025-01-17,P003,Notebook A4,Stationery,21,37.8
+2025-01-18,P003,Notebook A4,Stationery,30,54.0
+2025-01-19,P003,Notebook A4,Stationery,22,39.6
+2025-01-20,P003,Notebook A4,Stationery,17,30.6
+2025-01-21,P003,Notebook A4,Stationery,19,34.2
+2025-01-22,P003,Notebook A4,Stationery,18,32.4
+2025-01-23,P003,Notebook A4,Stationery,16,28.8
+2025-01-24,P003,Notebook A4,Stationery,23,41.4
+2025-01-25,P003,Notebook A4,Stationery,30,54.0
+2025-01-26,P003,Notebook A4,Stationery,24,43.2
+2025-01-27,P003,Notebook A4,Stationery,12,21.6
+2025-01-28,P003,Notebook A4,Stationery,11,19.8
+2025-01-29,P003,Notebook A4,Stationery,19,34.2
+2025-01-30,P003,Notebook A4,Stationery,12,21.6
+2025-01-31,P003,Notebook A4,Stationery,19,34.2
+2025-02-01,P003,Notebook A4,Stationery,21,37.8
+2025-02-02,P003,Notebook A4,Stationery,11,19.8
+2025-02-03,P003,Notebook A4,Stationery,23,41.4
+2025-02-04,P003,Notebook A4,Stationery,20,36.0
+2025-02-05,P003,Notebook A4,Stationery,16,28.8
+2025-02-06,P003,Notebook A4,Stationery,22,39.6
+2025-02-07,P003,Notebook A4,Stationery,21,37.8
+2025-02-08,P003,Notebook A4,Stationery,27,48.6
+2025-02-09,P003,Notebook A4,Stationery,22,39.6
+2025-02-10,P003,Notebook A4,Stationery,19,34.2
+2025-02-11,P003,Notebook A4,Stationery,19,34.2
+2025-02-12,P003,Notebook A4,Stationery,27,48.6
+2025-02-13,P003,Notebook A4,Stationery,19,34.2
+2025-02-14,P003,Notebook A4,Stationery,28,50.4
+2025-02-15,P003,Notebook A4,Stationery,28,50.4
+2025-02-16,P003,Notebook A4,Stationery,26,46.8
+2025-02-17,P003,Notebook A4,Stationery,14,25.2
+2025-02-18,P003,Notebook A4,Stationery,20,36.0
+2025-02-19,P003,Notebook A4,Stationery,25,45.0
+2025-02-20,P003,Notebook A4,Stationery,15,27.0
+2025-02-21,P003,Notebook A4,Stationery,26,46.8
+2025-02-22,P003,Notebook A4,Stationery,24,43.2
+2025-02-23,P003,Notebook A4,Stationery,23,41.4
+2025-02-24,P003,Notebook A4,Stationery,22,39.6
+2025-02-25,P003,Notebook A4,Stationery,19,34.2
+2025-02-26,P003,Notebook A4,Stationery,23,41.4
+2025-02-27,P003,Notebook A4,Stationery,29,52.2
+2025-02-28,P003,Notebook A4,Stationery,25,45.0
+2025-03-01,P003,Notebook A4,Stationery,28,50.4
+2025-03-02,P003,Notebook A4,Stationery,25,45.0
+2025-03-03,P003,Notebook A4,Stationery,13,23.4
+2025-03-04,P003,Notebook A4,Stationery,20,36.0
+2025-03-05,P003,Notebook A4,Stationery,14,25.2
+2025-03-06,P003,Notebook A4,Stationery,27,48.6
+2025-03-07,P003,Notebook A4,Stationery,13,23.4
+2025-03-08,P003,Notebook A4,Stationery,27,48.6
+2025-03-09,P003,Notebook A4,Stationery,29,52.2
+2025-03-10,P003,Notebook A4,Stationery,16,28.8
+2025-03-11,P003,Notebook A4,Stationery,15,27.0
+2025-03-12,P003,Notebook A4,Stationery,28,50.4
+2025-03-13,P003,Notebook A4,Stationery,29,52.2
+2025-03-14,P003,Notebook A4,Stationery,22,39.6
+2025-03-15,P003,Notebook A4,Stationery,36,64.8
+2025-03-16,P003,Notebook A4,Stationery,24,43.2
+2025-03-17,P003,Notebook A4,Stationery,18,32.4
+2025-03-18,P003,Notebook A4,Stationery,21,37.8
+2025-03-19,P003,Notebook A4,Stationery,24,43.2
+2025-03-20,P003,Notebook A4,Stationery,27,48.6
+2025-03-21,P003,Notebook A4,Stationery,34,61.2
+2025-03-22,P003,Notebook A4,Stationery,37,66.6
+2025-03-23,P003,Notebook A4,Stationery,33,59.4
+2025-03-24,P003,Notebook A4,Stationery,25,45.0
+2025-03-25,P003,Notebook A4,Stationery,19,34.2
+2025-03-26,P003,Notebook A4,Stationery,20,36.0
+2025-03-27,P003,Notebook A4,Stationery,30,54.0
+2025-03-28,P003,Notebook A4,Stationery,31,55.8
+2025-03-29,P003,Notebook A4,Stationery,35,63.0
+2025-03-30,P003,Notebook A4,Stationery,27,48.6
+2025-03-31,P003,Notebook A4,Stationery,30,54.0
+2025-04-01,P003,Notebook A4,Stationery,21,37.8
+2025-04-02,P003,Notebook A4,Stationery,28,50.4
+2025-04-03,P003,Notebook A4,Stationery,30,54.0
+2025-04-04,P003,Notebook A4,Stationery,33,59.4
+2025-04-05,P003,Notebook A4,Stationery,44,79.2
+2025-04-06,P003,Notebook A4,Stationery,26,46.8
+2025-04-07,P003,Notebook A4,Stationery,23,41.4
+2025-04-08,P003,Notebook A4,Stationery,33,59.4
+2025-04-09,P003,Notebook A4,Stationery,18,32.4
+2025-04-10,P003,Notebook A4,Stationery,21,37.8
+2025-04-11,P003,Notebook A4,Stationery,31,55.8
+2025-04-12,P003,Notebook A4,Stationery,35,63.0
+2025-04-13,P003,Notebook A4,Stationery,32,57.6
+2025-04-14,P003,Notebook A4,Stationery,22,39.6
+2025-04-15,P003,Notebook A4,Stationery,22,39.6
+2025-04-16,P003,Notebook A4,Stationery,27,48.6
+2025-04-17,P003,Notebook A4,Stationery,26,46.8
+2025-04-18,P003,Notebook A4,Stationery,32,57.6
+2025-04-19,P003,Notebook A4,Stationery,42,75.6
+2025-04-20,P003,Notebook A4,Stationery,34,61.2
+2025-04-21,P003,Notebook A4,Stationery,26,46.8
+2025-04-22,P003,Notebook A4,Stationery,27,48.6
+2025-04-23,P003,Notebook A4,Stationery,32,57.6
+2025-04-24,P003,Notebook A4,Stationery,33,59.4
+2025-04-25,P003,Notebook A4,Stationery,27,48.6
+2025-04-26,P003,Notebook A4,Stationery,41,73.8
+2025-04-27,P003,Notebook A4,Stationery,30,54.0
+2025-04-28,P003,Notebook A4,Stationery,21,37.8
+2025-04-29,P003,Notebook A4,Stationery,23,41.4
+2025-04-30,P003,Notebook A4,Stationery,24,43.2
+2025-05-01,P003,Notebook A4,Stationery,26,46.8
+2025-05-02,P003,Notebook A4,Stationery,25,45.0
+2025-05-03,P003,Notebook A4,Stationery,44,79.2
+2025-05-04,P003,Notebook A4,Stationery,42,75.6
+2025-05-05,P003,Notebook A4,Stationery,22,39.6
+2025-05-06,P003,Notebook A4,Stationery,22,39.6
+2025-05-07,P003,Notebook A4,Stationery,26,46.8
+2025-05-08,P003,Notebook A4,Stationery,27,48.6
+2025-05-09,P003,Notebook A4,Stationery,29,52.2
+2025-05-10,P003,Notebook A4,Stationery,34,61.2
+2025-05-11,P003,Notebook A4,Stationery,30,54.0
+2025-05-12,P003,Notebook A4,Stationery,31,55.8
+2025-05-13,P003,Notebook A4,Stationery,26,46.8
+2025-05-14,P003,Notebook A4,Stationery,23,41.4
+2025-05-15,P003,Notebook A4,Stationery,28,50.4
+2025-05-16,P003,Notebook A4,Stationery,35,63.0
+2025-05-17,P003,Notebook A4,Stationery,28,50.4
+2025-05-18,P003,Notebook A4,Stationery,40,72.0
+2025-05-19,P003,Notebook A4,Stationery,24,43.2
+2025-05-20,P003,Notebook A4,Stationery,36,64.8
+2025-05-21,P003,Notebook A4,Stationery,30,54.0
+2025-05-22,P003,Notebook A4,Stationery,20,36.0
+2025-05-23,P003,Notebook A4,Stationery,31,55.8
+2025-05-24,P003,Notebook A4,Stationery,38,68.4
+2025-05-25,P003,Notebook A4,Stationery,43,77.4
+2025-05-26,P003,Notebook A4,Stationery,34,61.2
+2025-05-27,P003,Notebook A4,Stationery,39,70.2
+2025-05-28,P003,Notebook A4,Stationery,32,57.6
+2025-05-29,P003,Notebook A4,Stationery,38,68.4
+2025-05-30,P003,Notebook A4,Stationery,50,90.0
+2025-05-31,P003,Notebook A4,Stationery,44,79.2
+2025-06-01,P003,Notebook A4,Stationery,48,86.4
+2025-06-02,P003,Notebook A4,Stationery,30,54.0
+2025-06-03,P003,Notebook A4,Stationery,25,45.0
+2025-06-04,P003,Notebook A4,Stationery,36,64.8
+2025-06-05,P003,Notebook A4,Stationery,27,48.6
+2025-06-06,P003,Notebook A4,Stationery,43,77.4
+2025-06-07,P003,Notebook A4,Stationery,30,54.0
+2025-06-08,P003,Notebook A4,Stationery,32,57.6
+2025-06-09,P003,Notebook A4,Stationery,26,46.8
+2025-06-10,P003,Notebook A4,Stationery,21,37.8
+2025-06-11,P003,Notebook A4,Stationery,30,54.0
+2025-06-12,P003,Notebook A4,Stationery,32,57.6
+2025-06-13,P003,Notebook A4,Stationery,31,55.8
+2025-06-14,P003,Notebook A4,Stationery,52,93.6
+2025-06-15,P003,Notebook A4,Stationery,28,50.4
+2025-06-16,P003,Notebook A4,Stationery,30,54.0
+2025-06-17,P003,Notebook A4,Stationery,33,59.4
+2025-06-18,P003,Notebook A4,Stationery,42,75.6
+2025-06-19,P003,Notebook A4,Stationery,36,64.8
+2025-06-20,P003,Notebook A4,Stationery,42,75.6
+2025-06-21,P003,Notebook A4,Stationery,45,81.0
+2025-06-22,P003,Notebook A4,Stationery,28,50.4
+2025-06-23,P003,Notebook A4,Stationery,40,72.0
+2025-06-24,P003,Notebook A4,Stationery,31,55.8
+2025-06-25,P003,Notebook A4,Stationery,46,82.8
+2025-06-26,P003,Notebook A4,Stationery,31,55.8
+2025-06-27,P003,Notebook A4,Stationery,31,55.8
+2025-06-28,P003,Notebook A4,Stationery,43,77.4
+2025-06-29,P003,Notebook A4,Stationery,41,73.8
+2025-06-30,P003,Notebook A4,Stationery,29,52.2
+2025-07-01,P003,Notebook A4,Stationery,28,50.4
+2025-07-02,P003,Notebook A4,Stationery,35,63.0
+2025-07-03,P003,Notebook A4,Stationery,35,63.0
+2025-07-04,P003,Notebook A4,Stationery,38,68.4
+2025-07-05,P003,Notebook A4,Stationery,41,73.8
+2025-07-06,P003,Notebook A4,Stationery,37,66.6
+2025-07-07,P003,Notebook A4,Stationery,33,59.4
+2025-07-08,P003,Notebook A4,Stationery,36,64.8
+2025-07-09,P003,Notebook A4,Stationery,33,59.4
+2025-07-10,P003,Notebook A4,Stationery,38,68.4
+2025-07-11,P003,Notebook A4,Stationery,33,59.4
+2025-07-12,P003,Notebook A4,Stationery,55,99.0
+2025-07-13,P003,Notebook A4,Stationery,38,68.4
+2025-07-14,P003,Notebook A4,Stationery,29,52.2
+2025-07-15,P003,Notebook A4,Stationery,27,48.6
+2025-07-16,P003,Notebook A4,Stationery,35,63.0
+2025-07-17,P003,Notebook A4,Stationery,39,70.2
+2025-07-18,P003,Notebook A4,Stationery,40,72.0
+2025-07-19,P003,Notebook A4,Stationery,45,81.0
+2025-07-20,P003,Notebook A4,Stationery,54,97.2
+2025-07-21,P003,Notebook A4,Stationery,34,61.2
+2025-07-22,P003,Notebook A4,Stationery,26,46.8
+2025-07-23,P003,Notebook A4,Stationery,31,55.8
+2025-07-24,P003,Notebook A4,Stationery,31,55.8
+2025-07-25,P003,Notebook A4,Stationery,39,70.2
+2025-07-26,P003,Notebook A4,Stationery,48,86.4
+2025-07-27,P003,Notebook A4,Stationery,43,77.4
+2025-07-28,P003,Notebook A4,Stationery,30,54.0
+2025-07-29,P003,Notebook A4,Stationery,34,61.2
+2025-07-30,P003,Notebook A4,Stationery,44,79.2
+2025-07-31,P003,Notebook A4,Stationery,35,63.0
+2025-08-01,P003,Notebook A4,Stationery,39,70.2
+2025-08-02,P003,Notebook A4,Stationery,39,70.2
+2025-08-03,P003,Notebook A4,Stationery,29,52.2
+2025-08-04,P003,Notebook A4,Stationery,34,61.2
+2025-08-05,P003,Notebook A4,Stationery,49,88.2
+2025-08-06,P003,Notebook A4,Stationery,42,75.6
+2025-08-07,P003,Notebook A4,Stationery,26,46.8
+2025-08-08,P003,Notebook A4,Stationery,37,66.6
+2025-08-09,P003,Notebook A4,Stationery,53,95.4
+2025-08-10,P003,Notebook A4,Stationery,35,63.0
+2025-08-11,P003,Notebook A4,Stationery,23,41.4
+2025-08-12,P003,Notebook A4,Stationery,34,61.2
+2025-08-13,P003,Notebook A4,Stationery,29,52.2
+2025-08-14,P003,Notebook A4,Stationery,34,61.2
+2025-08-15,P003,Notebook A4,Stationery,36,64.8
+2025-08-16,P003,Notebook A4,Stationery,49,88.2
+2025-08-17,P003,Notebook A4,Stationery,36,64.8
+2025-08-18,P003,Notebook A4,Stationery,30,54.0
+2025-08-19,P003,Notebook A4,Stationery,33,59.4
+2025-08-20,P003,Notebook A4,Stationery,26,46.8
+2025-08-21,P003,Notebook A4,Stationery,30,54.0
+2025-08-22,P003,Notebook A4,Stationery,30,54.0
+2025-08-23,P003,Notebook A4,Stationery,41,73.8
+2025-08-24,P003,Notebook A4,Stationery,38,68.4
+2025-08-25,P003,Notebook A4,Stationery,29,52.2
+2025-08-26,P003,Notebook A4,Stationery,30,54.0
+2025-08-27,P003,Notebook A4,Stationery,28,50.4
+2025-08-28,P003,Notebook A4,Stationery,32,57.6
+2025-08-29,P003,Notebook A4,Stationery,24,43.2
+2025-08-30,P003,Notebook A4,Stationery,33,59.4
+2025-08-31,P003,Notebook A4,Stationery,31,55.8
+2025-09-01,P003,Notebook A4,Stationery,36,64.8
+2025-09-02,P003,Notebook A4,Stationery,28,50.4
+2025-09-03,P003,Notebook A4,Stationery,41,73.8
+2025-09-04,P003,Notebook A4,Stationery,21,37.8
+2025-09-05,P003,Notebook A4,Stationery,26,46.8
+2025-09-06,P003,Notebook A4,Stationery,36,64.8
+2025-09-07,P003,Notebook A4,Stationery,39,70.2
+2025-09-08,P003,Notebook A4,Stationery,25,45.0
+2025-09-09,P003,Notebook A4,Stationery,28,50.4
+2025-09-10,P003,Notebook A4,Stationery,28,50.4
+2025-09-11,P003,Notebook A4,Stationery,44,79.2
+2025-09-12,P003,Notebook A4,Stationery,34,61.2
+2025-09-13,P003,Notebook A4,Stationery,27,48.6
+2025-09-14,P003,Notebook A4,Stationery,23,41.4
+2025-09-15,P003,Notebook A4,Stationery,27,48.6
+2025-09-16,P003,Notebook A4,Stationery,19,34.2
+2025-09-17,P003,Notebook A4,Stationery,30,54.0
+2025-09-18,P003,Notebook A4,Stationery,28,50.4
+2025-09-19,P003,Notebook A4,Stationery,28,50.4
+2025-09-20,P003,Notebook A4,Stationery,27,48.6
+2025-09-21,P003,Notebook A4,Stationery,29,52.2
+2025-09-22,P003,Notebook A4,Stationery,19,34.2
+2025-09-23,P003,Notebook A4,Stationery,25,45.0
+2025-09-24,P003,Notebook A4,Stationery,32,57.6
+2025-09-25,P003,Notebook A4,Stationery,36,64.8
+2025-09-26,P003,Notebook A4,Stationery,33,59.4
+2025-09-27,P003,Notebook A4,Stationery,36,64.8
+2025-09-28,P003,Notebook A4,Stationery,27,48.6
+2025-09-29,P003,Notebook A4,Stationery,22,39.6
+2025-09-30,P003,Notebook A4,Stationery,36,64.8
+2025-10-01,P003,Notebook A4,Stationery,28,50.4
+2025-10-02,P003,Notebook A4,Stationery,24,43.2
+2025-10-03,P003,Notebook A4,Stationery,22,39.6
+2025-10-04,P003,Notebook A4,Stationery,30,54.0
+2025-10-05,P003,Notebook A4,Stationery,29,52.2
+2025-10-06,P003,Notebook A4,Stationery,28,50.4
+2025-10-07,P003,Notebook A4,Stationery,26,46.8
+2025-10-08,P003,Notebook A4,Stationery,27,48.6
+2025-10-09,P003,Notebook A4,Stationery,30,54.0
+2025-10-10,P003,Notebook A4,Stationery,23,41.4
+2025-10-11,P003,Notebook A4,Stationery,31,55.8
+2025-10-12,P003,Notebook A4,Stationery,30,54.0
+2025-10-13,P003,Notebook A4,Stationery,24,43.2
+2025-10-14,P003,Notebook A4,Stationery,25,45.0
+2025-10-15,P003,Notebook A4,Stationery,22,39.6
+2025-10-16,P003,Notebook A4,Stationery,25,45.0
+2025-10-17,P003,Notebook A4,Stationery,42,75.6
+2025-10-18,P003,Notebook A4,Stationery,34,61.2
+2025-10-19,P003,Notebook A4,Stationery,29,52.2
+2025-10-20,P003,Notebook A4,Stationery,18,32.4
+2025-10-21,P003,Notebook A4,Stationery,18,32.4
+2025-10-22,P003,Notebook A4,Stationery,22,39.6
+2025-10-23,P003,Notebook A4,Stationery,35,63.0
+2025-10-24,P003,Notebook A4,Stationery,27,48.6
+2025-10-25,P003,Notebook A4,Stationery,31,55.8
+2025-10-26,P003,Notebook A4,Stationery,32,57.6
+2025-10-27,P003,Notebook A4,Stationery,18,32.4
+2025-10-28,P003,Notebook A4,Stationery,22,39.6
+2025-10-29,P003,Notebook A4,Stationery,28,50.4
+2025-10-30,P003,Notebook A4,Stationery,26,46.8
+2025-10-31,P003,Notebook A4,Stationery,29,52.2
+2025-11-01,P003,Notebook A4,Stationery,22,39.6
+2025-11-02,P003,Notebook A4,Stationery,21,37.8
+2025-11-03,P003,Notebook A4,Stationery,28,50.4
+2025-11-04,P003,Notebook A4,Stationery,19,34.2
+2025-11-05,P003,Notebook A4,Stationery,25,45.0
+2025-11-06,P003,Notebook A4,Stationery,22,39.6
+2025-11-07,P003,Notebook A4,Stationery,28,50.4
+2025-11-08,P003,Notebook A4,Stationery,40,72.0
+2025-11-09,P003,Notebook A4,Stationery,32,57.6
+2025-11-10,P003,Notebook A4,Stationery,30,54.0
+2025-11-11,P003,Notebook A4,Stationery,20,36.0
+2025-11-12,P003,Notebook A4,Stationery,27,48.6
+2025-11-13,P003,Notebook A4,Stationery,28,50.4
+2025-11-14,P003,Notebook A4,Stationery,28,50.4
+2025-11-15,P003,Notebook A4,Stationery,27,48.6
+2025-11-16,P003,Notebook A4,Stationery,39,70.2
+2025-11-17,P003,Notebook A4,Stationery,28,50.4
+2025-11-18,P003,Notebook A4,Stationery,22,39.6
+2025-11-19,P003,Notebook A4,Stationery,26,46.8
+2025-11-20,P003,Notebook A4,Stationery,23,41.4
+2025-11-21,P003,Notebook A4,Stationery,26,46.8
+2025-11-22,P003,Notebook A4,Stationery,29,52.2
+2025-11-23,P003,Notebook A4,Stationery,30,54.0
+2025-11-24,P003,Notebook A4,Stationery,19,34.2
+2025-11-25,P003,Notebook A4,Stationery,21,37.8
+2025-11-26,P003,Notebook A4,Stationery,21,37.8
+2025-11-27,P003,Notebook A4,Stationery,19,34.2
+2025-11-28,P003,Notebook A4,Stationery,24,43.2
+2025-11-29,P003,Notebook A4,Stationery,30,54.0
+2025-11-30,P003,Notebook A4,Stationery,35,63.0
+2025-12-01,P003,Notebook A4,Stationery,20,36.0
+2025-12-02,P003,Notebook A4,Stationery,21,37.8
+2025-12-03,P003,Notebook A4,Stationery,27,48.6
+2025-12-04,P003,Notebook A4,Stationery,25,45.0
+2025-12-05,P003,Notebook A4,Stationery,25,45.0
+2025-12-06,P003,Notebook A4,Stationery,33,59.4
+2025-12-07,P003,Notebook A4,Stationery,28,50.4
+2025-12-08,P003,Notebook A4,Stationery,23,41.4
+2025-12-09,P003,Notebook A4,Stationery,23,41.4
+2025-12-10,P003,Notebook A4,Stationery,29,52.2
+2025-12-11,P003,Notebook A4,Stationery,15,27.0
+2025-12-12,P003,Notebook A4,Stationery,15,27.0
+2025-12-13,P003,Notebook A4,Stationery,19,34.2
+2025-12-14,P003,Notebook A4,Stationery,26,46.8
+2025-12-15,P003,Notebook A4,Stationery,17,30.6
+2025-12-16,P003,Notebook A4,Stationery,15,27.0
+2025-12-17,P003,Notebook A4,Stationery,14,25.2
+2025-12-18,P003,Notebook A4,Stationery,17,30.6
+2025-12-19,P003,Notebook A4,Stationery,23,41.4
+2025-12-20,P003,Notebook A4,Stationery,30,54.0
+2025-12-21,P003,Notebook A4,Stationery,24,43.2
+2025-12-22,P003,Notebook A4,Stationery,20,36.0
+2025-12-23,P003,Notebook A4,Stationery,22,39.6
+2025-12-24,P003,Notebook A4,Stationery,16,28.8
+2025-12-25,P003,Notebook A4,Stationery,19,34.2
+2025-12-26,P003,Notebook A4,Stationery,25,45.0
+2025-12-27,P003,Notebook A4,Stationery,28,50.4
+2025-12-28,P003,Notebook A4,Stationery,42,75.6
+2025-12-29,P003,Notebook A4,Stationery,11,19.8
+2025-12-30,P003,Notebook A4,Stationery,18,32.4
+2025-12-31,P003,Notebook A4,Stationery,21,37.8
+2026-01-01,P003,Notebook A4,Stationery,21,37.8
+2026-01-02,P003,Notebook A4,Stationery,27,48.6
+2026-01-03,P003,Notebook A4,Stationery,33,59.4
+2026-01-04,P003,Notebook A4,Stationery,20,36.0
+2026-01-05,P003,Notebook A4,Stationery,17,30.6
+2026-01-06,P003,Notebook A4,Stationery,15,27.0
+2026-01-07,P003,Notebook A4,Stationery,26,46.8
+2026-01-08,P003,Notebook A4,Stationery,33,59.4
+2026-01-09,P003,Notebook A4,Stationery,20,36.0
+2026-01-10,P003,Notebook A4,Stationery,30,54.0
+2026-01-11,P003,Notebook A4,Stationery,24,43.2
+2026-01-12,P003,Notebook A4,Stationery,15,27.0
+2026-01-13,P003,Notebook A4,Stationery,19,34.2
+2026-01-14,P003,Notebook A4,Stationery,18,32.4
+2026-01-15,P003,Notebook A4,Stationery,23,41.4
+2026-01-16,P003,Notebook A4,Stationery,31,55.8
+2026-01-17,P003,Notebook A4,Stationery,36,64.8
+2026-01-18,P003,Notebook A4,Stationery,17,30.6
+2026-01-19,P003,Notebook A4,Stationery,12,21.6
+2026-01-20,P003,Notebook A4,Stationery,25,45.0
+2026-01-21,P003,Notebook A4,Stationery,20,36.0
+2026-01-22,P003,Notebook A4,Stationery,22,39.6
+2026-01-23,P003,Notebook A4,Stationery,24,43.2
+2026-01-24,P003,Notebook A4,Stationery,28,50.4
+2026-01-25,P003,Notebook A4,Stationery,35,63.0
+2026-01-26,P003,Notebook A4,Stationery,20,36.0
+2026-01-27,P003,Notebook A4,Stationery,17,30.6
+2026-01-28,P003,Notebook A4,Stationery,27,48.6
+2026-01-29,P003,Notebook A4,Stationery,27,48.6
+2026-01-30,P003,Notebook A4,Stationery,26,46.8
+2026-01-31,P003,Notebook A4,Stationery,23,41.4
+2026-02-01,P003,Notebook A4,Stationery,16,28.8
+2026-02-02,P003,Notebook A4,Stationery,25,45.0
+2026-02-03,P003,Notebook A4,Stationery,21,37.8
+2026-02-04,P003,Notebook A4,Stationery,15,27.0
+2026-02-05,P003,Notebook A4,Stationery,24,43.2
+2026-02-06,P003,Notebook A4,Stationery,25,45.0
+2026-02-07,P003,Notebook A4,Stationery,23,41.4
+2026-02-08,P003,Notebook A4,Stationery,29,52.2
+2026-02-09,P003,Notebook A4,Stationery,27,48.6
+2026-02-10,P003,Notebook A4,Stationery,32,57.6
+2026-02-11,P003,Notebook A4,Stationery,22,39.6
+2026-02-12,P003,Notebook A4,Stationery,19,34.2
+2026-02-13,P003,Notebook A4,Stationery,29,52.2
+2026-02-14,P003,Notebook A4,Stationery,29,52.2
+2026-02-15,P003,Notebook A4,Stationery,20,36.0
+2026-02-16,P003,Notebook A4,Stationery,18,32.4
+2026-02-17,P003,Notebook A4,Stationery,22,39.6
+2026-02-18,P003,Notebook A4,Stationery,24,43.2
+2026-02-19,P003,Notebook A4,Stationery,27,48.6
+2026-02-20,P003,Notebook A4,Stationery,34,61.2
+2026-02-21,P003,Notebook A4,Stationery,30,54.0
+2026-02-22,P003,Notebook A4,Stationery,23,41.4
+2026-02-23,P003,Notebook A4,Stationery,19,34.2
+2026-02-24,P003,Notebook A4,Stationery,25,45.0
+2026-02-25,P003,Notebook A4,Stationery,18,32.4
+2026-02-26,P003,Notebook A4,Stationery,25,45.0
+2026-02-27,P003,Notebook A4,Stationery,25,45.0
+2026-02-28,P003,Notebook A4,Stationery,25,45.0
+2026-03-01,P003,Notebook A4,Stationery,22,39.6
+2026-03-02,P003,Notebook A4,Stationery,27,48.6
+2026-03-03,P003,Notebook A4,Stationery,22,39.6
+2026-03-04,P003,Notebook A4,Stationery,32,57.6
+2026-03-05,P003,Notebook A4,Stationery,32,57.6
+2026-03-06,P003,Notebook A4,Stationery,26,46.8
+2026-03-07,P003,Notebook A4,Stationery,36,64.8
+2026-03-08,P003,Notebook A4,Stationery,25,45.0
+2026-03-09,P003,Notebook A4,Stationery,23,41.4
+2026-03-10,P003,Notebook A4,Stationery,21,37.8
+2026-03-11,P003,Notebook A4,Stationery,26,46.8
+2026-03-12,P003,Notebook A4,Stationery,27,48.6
+2026-03-13,P003,Notebook A4,Stationery,23,41.4
+2026-03-14,P003,Notebook A4,Stationery,28,50.4
+2026-03-15,P003,Notebook A4,Stationery,27,48.6
+2026-03-16,P003,Notebook A4,Stationery,29,52.2
+2026-03-17,P003,Notebook A4,Stationery,25,45.0
+2026-03-18,P003,Notebook A4,Stationery,31,55.8
+2026-03-19,P003,Notebook A4,Stationery,23,41.4
+2026-03-20,P003,Notebook A4,Stationery,16,28.8
+2026-03-21,P003,Notebook A4,Stationery,25,45.0
+2026-03-22,P003,Notebook A4,Stationery,29,52.2
+2026-03-23,P003,Notebook A4,Stationery,25,45.0
+2026-03-24,P003,Notebook A4,Stationery,28,50.4
+2026-03-25,P003,Notebook A4,Stationery,27,48.6
+2026-03-26,P003,Notebook A4,Stationery,21,37.8
+2026-03-27,P003,Notebook A4,Stationery,29,52.2
+2026-03-28,P003,Notebook A4,Stationery,29,52.2
+2026-03-29,P003,Notebook A4,Stationery,26,46.8
+2026-03-30,P003,Notebook A4,Stationery,33,59.4
+2026-03-31,P003,Notebook A4,Stationery,28,50.4
+2026-04-01,P003,Notebook A4,Stationery,27,48.6
+2026-04-02,P003,Notebook A4,Stationery,29,52.2
+2026-04-03,P003,Notebook A4,Stationery,31,55.8
+2026-04-04,P003,Notebook A4,Stationery,42,75.6
+2026-04-05,P003,Notebook A4,Stationery,41,73.8
+2026-04-06,P003,Notebook A4,Stationery,31,55.8
+2026-04-07,P003,Notebook A4,Stationery,24,43.2
+2026-04-08,P003,Notebook A4,Stationery,28,50.4
+2026-04-09,P003,Notebook A4,Stationery,26,46.8
+2026-04-10,P003,Notebook A4,Stationery,32,57.6
+2026-04-11,P003,Notebook A4,Stationery,45,81.0
+2026-04-12,P003,Notebook A4,Stationery,37,66.6
+2026-04-13,P003,Notebook A4,Stationery,20,36.0
+2026-04-14,P003,Notebook A4,Stationery,26,46.8
+2026-04-15,P003,Notebook A4,Stationery,33,59.4
+2026-04-16,P003,Notebook A4,Stationery,32,57.6
+2026-04-17,P003,Notebook A4,Stationery,42,75.6
+2026-04-18,P003,Notebook A4,Stationery,30,54.0
+2026-04-19,P003,Notebook A4,Stationery,34,61.2
+2026-04-20,P003,Notebook A4,Stationery,32,57.6
+2026-04-21,P003,Notebook A4,Stationery,20,36.0
+2026-04-22,P003,Notebook A4,Stationery,34,61.2
+2026-04-23,P003,Notebook A4,Stationery,35,63.0
+2026-04-24,P003,Notebook A4,Stationery,30,54.0
+2026-04-25,P003,Notebook A4,Stationery,45,81.0
+2026-04-26,P003,Notebook A4,Stationery,40,72.0
+2026-04-27,P003,Notebook A4,Stationery,29,52.2
+2026-04-28,P003,Notebook A4,Stationery,32,57.6
+2026-04-29,P003,Notebook A4,Stationery,24,43.2
+2026-04-30,P003,Notebook A4,Stationery,20,36.0
+2026-05-01,P003,Notebook A4,Stationery,33,59.4
+2026-05-02,P003,Notebook A4,Stationery,45,81.0
+2026-05-03,P003,Notebook A4,Stationery,26,46.8
+2026-05-04,P003,Notebook A4,Stationery,25,45.0
+2026-05-05,P003,Notebook A4,Stationery,35,63.0
+2026-05-06,P003,Notebook A4,Stationery,28,50.4
+2026-05-07,P003,Notebook A4,Stationery,27,48.6
+2026-05-08,P003,Notebook A4,Stationery,42,75.6
+2026-05-09,P003,Notebook A4,Stationery,43,77.4
+2026-05-10,P003,Notebook A4,Stationery,35,63.0
+2026-05-11,P003,Notebook A4,Stationery,24,43.2
+2026-05-12,P003,Notebook A4,Stationery,38,68.4
+2026-05-13,P003,Notebook A4,Stationery,38,68.4
+2026-05-14,P003,Notebook A4,Stationery,34,61.2
+2026-05-15,P003,Notebook A4,Stationery,41,73.8
+2026-05-16,P003,Notebook A4,Stationery,46,82.8
+2026-05-17,P003,Notebook A4,Stationery,40,72.0
+2026-05-18,P003,Notebook A4,Stationery,27,48.6
+2026-05-19,P003,Notebook A4,Stationery,36,64.8
+2026-05-20,P003,Notebook A4,Stationery,32,57.6
+2026-05-21,P003,Notebook A4,Stationery,32,57.6
+2026-05-22,P003,Notebook A4,Stationery,42,75.6
+2026-05-23,P003,Notebook A4,Stationery,52,93.6
+2026-05-24,P003,Notebook A4,Stationery,49,88.2
+2026-05-25,P003,Notebook A4,Stationery,35,63.0
+2026-05-26,P003,Notebook A4,Stationery,30,54.0
+2026-05-27,P003,Notebook A4,Stationery,26,46.8
+2026-05-28,P003,Notebook A4,Stationery,35,63.0
+2026-05-29,P003,Notebook A4,Stationery,42,75.6
+2026-05-30,P003,Notebook A4,Stationery,35,63.0
+2026-05-31,P003,Notebook A4,Stationery,49,88.2
+2026-06-01,P003,Notebook A4,Stationery,27,48.6
+2026-06-02,P003,Notebook A4,Stationery,29,52.2
+2026-06-03,P003,Notebook A4,Stationery,31,55.8
+2026-06-04,P003,Notebook A4,Stationery,39,70.2
+2026-06-05,P003,Notebook A4,Stationery,37,66.6
+2026-06-06,P003,Notebook A4,Stationery,38,68.4
+2026-06-07,P003,Notebook A4,Stationery,36,64.8
+2026-06-08,P003,Notebook A4,Stationery,33,59.4
+2026-06-09,P003,Notebook A4,Stationery,44,79.2
+2026-06-10,P003,Notebook A4,Stationery,32,57.6
+2026-06-11,P003,Notebook A4,Stationery,44,79.2
+2026-06-12,P003,Notebook A4,Stationery,32,57.6
+2026-06-13,P003,Notebook A4,Stationery,45,81.0
+2026-06-14,P003,Notebook A4,Stationery,52,93.6
+2026-06-15,P003,Notebook A4,Stationery,35,63.0
+2026-06-16,P003,Notebook A4,Stationery,34,61.2
+2026-06-17,P003,Notebook A4,Stationery,37,66.6
+2026-06-18,P003,Notebook A4,Stationery,44,79.2
+2026-06-19,P003,Notebook A4,Stationery,50,90.0
+2026-06-20,P003,Notebook A4,Stationery,39,70.2
+2026-06-21,P003,Notebook A4,Stationery,46,82.8
+2026-06-22,P003,Notebook A4,Stationery,26,46.8
+2026-06-23,P003,Notebook A4,Stationery,47,84.6
+2026-06-24,P003,Notebook A4,Stationery,41,73.8
+2026-06-25,P003,Notebook A4,Stationery,34,61.2
+2026-06-26,P003,Notebook A4,Stationery,50,90.0
+2026-06-27,P003,Notebook A4,Stationery,47,84.6
+2026-06-28,P003,Notebook A4,Stationery,48,86.4
+2026-06-29,P003,Notebook A4,Stationery,32,57.6
+2026-06-30,P003,Notebook A4,Stationery,33,59.4
+2026-07-01,P003,Notebook A4,Stationery,37,66.6
+2026-07-02,P003,Notebook A4,Stationery,35,63.0
+2026-07-03,P003,Notebook A4,Stationery,34,61.2
+2026-07-04,P003,Notebook A4,Stationery,36,64.8
+2026-07-05,P003,Notebook A4,Stationery,37,66.6
+2026-07-06,P003,Notebook A4,Stationery,40,72.0
+2026-07-07,P003,Notebook A4,Stationery,37,66.6
+2026-07-08,P003,Notebook A4,Stationery,38,68.4
+2026-07-09,P003,Notebook A4,Stationery,35,63.0
+2026-07-10,P003,Notebook A4,Stationery,42,75.6
+2026-07-11,P003,Notebook A4,Stationery,47,84.6
+2026-07-12,P003,Notebook A4,Stationery,39,70.2
+2026-07-13,P003,Notebook A4,Stationery,24,43.2
+2026-07-14,P003,Notebook A4,Stationery,41,73.8
+2026-07-15,P003,Notebook A4,Stationery,38,68.4
+2026-07-16,P003,Notebook A4,Stationery,35,63.0
+2026-07-17,P003,Notebook A4,Stationery,39,70.2
+2026-07-18,P003,Notebook A4,Stationery,59,106.2
+2026-07-19,P003,Notebook A4,Stationery,48,86.4
+2026-07-20,P003,Notebook A4,Stationery,27,48.6
+2026-07-21,P003,Notebook A4,Stationery,30,54.0
+2026-07-22,P003,Notebook A4,Stationery,42,75.6
+2026-07-23,P003,Notebook A4,Stationery,27,48.6
+2026-07-24,P003,Notebook A4,Stationery,41,73.8
+2026-07-25,P003,Notebook A4,Stationery,57,102.6
+2026-07-26,P003,Notebook A4,Stationery,37,66.6
+2026-07-27,P003,Notebook A4,Stationery,32,57.6
+2026-07-28,P003,Notebook A4,Stationery,46,82.8
+2026-07-29,P003,Notebook A4,Stationery,36,64.8
+2026-07-30,P003,Notebook A4,Stationery,49,88.2
+2026-07-31,P003,Notebook A4,Stationery,41,73.8
+2026-08-01,P003,Notebook A4,Stationery,51,91.8
+2026-08-02,P003,Notebook A4,Stationery,38,68.4
+2026-08-03,P003,Notebook A4,Stationery,37,66.6
+2026-08-04,P003,Notebook A4,Stationery,34,61.2
+2026-08-05,P003,Notebook A4,Stationery,32,57.6
+2026-08-06,P003,Notebook A4,Stationery,48,86.4
+2026-08-07,P003,Notebook A4,Stationery,38,68.4
+2026-08-08,P003,Notebook A4,Stationery,38,68.4
+2026-08-09,P003,Notebook A4,Stationery,43,77.4
+2026-08-10,P003,Notebook A4,Stationery,31,55.8
+2026-08-11,P003,Notebook A4,Stationery,29,52.2
+2026-08-12,P003,Notebook A4,Stationery,35,63.0
+2026-08-13,P003,Notebook A4,Stationery,23,41.4
+2026-08-14,P003,Notebook A4,Stationery,48,86.4
+2026-08-15,P003,Notebook A4,Stationery,45,81.0
+2026-08-16,P003,Notebook A4,Stationery,42,75.6
+2026-08-17,P003,Notebook A4,Stationery,34,61.2
+2026-08-18,P003,Notebook A4,Stationery,34,61.2
+2026-08-19,P003,Notebook A4,Stationery,34,61.2
+2026-08-20,P003,Notebook A4,Stationery,32,57.6
+2026-08-21,P003,Notebook A4,Stationery,41,73.8
+2026-08-22,P003,Notebook A4,Stationery,51,91.8
+2026-08-23,P003,Notebook A4,Stationery,46,82.8
+2026-08-24,P003,Notebook A4,Stationery,32,57.6
+2026-08-25,P003,Notebook A4,Stationery,27,48.6
+2026-08-26,P003,Notebook A4,Stationery,36,64.8
+2026-08-27,P003,Notebook A4,Stationery,40,72.0
+2026-08-28,P003,Notebook A4,Stationery,37,66.6
+2026-08-29,P003,Notebook A4,Stationery,33,59.4
+2026-08-30,P003,Notebook A4,Stationery,33,59.4
+2026-08-31,P003,Notebook A4,Stationery,40,72.0
+2026-09-01,P003,Notebook A4,Stationery,29,52.2
+2026-09-02,P003,Notebook A4,Stationery,32,57.6
+2026-09-03,P003,Notebook A4,Stationery,28,50.4
+2026-09-04,P003,Notebook A4,Stationery,31,55.8
+2026-09-05,P003,Notebook A4,Stationery,38,68.4
+2026-09-06,P003,Notebook A4,Stationery,47,84.6
+2026-09-07,P003,Notebook A4,Stationery,23,41.4
+2026-09-08,P003,Notebook A4,Stationery,32,57.6
+2026-09-09,P003,Notebook A4,Stationery,34,61.2
+2026-09-10,P003,Notebook A4,Stationery,31,55.8
+2026-09-11,P003,Notebook A4,Stationery,42,75.6
+2026-09-12,P003,Notebook A4,Stationery,39,70.2
+2026-09-13,P003,Notebook A4,Stationery,39,70.2
+2026-09-14,P003,Notebook A4,Stationery,30,54.0
+2026-09-15,P003,Notebook A4,Stationery,35,63.0
+2026-09-16,P003,Notebook A4,Stationery,33,59.4
+2026-09-17,P003,Notebook A4,Stationery,29,52.2
+2026-09-18,P003,Notebook A4,Stationery,36,64.8
+2026-09-19,P003,Notebook A4,Stationery,35,63.0
+2026-09-20,P003,Notebook A4,Stationery,41,73.8
+2026-09-21,P003,Notebook A4,Stationery,37,66.6
+2026-09-22,P003,Notebook A4,Stationery,23,41.4
+2026-09-23,P003,Notebook A4,Stationery,27,48.6
+2026-09-24,P003,Notebook A4,Stationery,33,59.4
+2026-09-25,P003,Notebook A4,Stationery,40,72.0
+2026-09-26,P003,Notebook A4,Stationery,36,64.8
+2026-09-27,P003,Notebook A4,Stationery,47,84.6
+2026-09-28,P003,Notebook A4,Stationery,30,54.0
+2026-09-29,P003,Notebook A4,Stationery,34,61.2
+2026-09-30,P003,Notebook A4,Stationery,39,70.2
+2026-10-01,P003,Notebook A4,Stationery,36,64.8
+2026-10-02,P003,Notebook A4,Stationery,28,50.4
+2026-10-03,P003,Notebook A4,Stationery,38,68.4
+2026-10-04,P003,Notebook A4,Stationery,34,61.2
+2026-10-05,P003,Notebook A4,Stationery,33,59.4
+2026-10-06,P003,Notebook A4,Stationery,39,70.2
+2026-10-07,P003,Notebook A4,Stationery,28,50.4
+2026-10-08,P003,Notebook A4,Stationery,28,50.4
+2026-10-09,P003,Notebook A4,Stationery,34,61.2
+2026-10-10,P003,Notebook A4,Stationery,34,61.2
+2026-10-11,P003,Notebook A4,Stationery,40,72.0
+2026-10-12,P003,Notebook A4,Stationery,32,57.6
+2026-10-13,P003,Notebook A4,Stationery,34,61.2
+2026-10-14,P003,Notebook A4,Stationery,32,57.6
+2026-10-15,P003,Notebook A4,Stationery,29,52.2
+2026-10-16,P003,Notebook A4,Stationery,36,64.8
+2026-10-17,P003,Notebook A4,Stationery,46,82.8
+2026-10-18,P003,Notebook A4,Stationery,36,64.8
+2026-10-19,P003,Notebook A4,Stationery,29,52.2
+2026-10-20,P003,Notebook A4,Stationery,30,54.0
+2026-10-21,P003,Notebook A4,Stationery,24,43.2
+2026-10-22,P003,Notebook A4,Stationery,25,45.0
+2026-10-23,P003,Notebook A4,Stationery,40,72.0
+2026-10-24,P003,Notebook A4,Stationery,35,63.0
+2026-10-25,P003,Notebook A4,Stationery,27,48.6
+2026-10-26,P003,Notebook A4,Stationery,26,46.8
+2026-10-27,P003,Notebook A4,Stationery,23,41.4
+2026-10-28,P003,Notebook A4,Stationery,26,46.8
+2026-10-29,P003,Notebook A4,Stationery,31,55.8
+2026-10-30,P003,Notebook A4,Stationery,29,52.2
+2026-10-31,P003,Notebook A4,Stationery,38,68.4
+2025-01-01,P004,Bottled Water 1.5L,Beverages,37,33.3
+2025-01-02,P004,Bottled Water 1.5L,Beverages,49,44.1
+2025-01-03,P004,Bottled Water 1.5L,Beverages,39,35.1
+2025-01-04,P004,Bottled Water 1.5L,Beverages,45,40.5
+2025-01-05,P004,Bottled Water 1.5L,Beverages,48,43.2
+2025-01-06,P004,Bottled Water 1.5L,Beverages,45,40.5
+2025-01-07,P004,Bottled Water 1.5L,Beverages,40,36.0
+2025-01-08,P004,Bottled Water 1.5L,Beverages,39,35.1
+2025-01-09,P004,Bottled Water 1.5L,Beverages,32,28.8
+2025-01-10,P004,Bottled Water 1.5L,Beverages,40,36.0
+2025-01-11,P004,Bottled Water 1.5L,Beverages,43,38.7
+2025-01-12,P004,Bottled Water 1.5L,Beverages,51,45.9
+2025-01-13,P004,Bottled Water 1.5L,Beverages,21,18.9
+2025-01-14,P004,Bottled Water 1.5L,Beverages,41,36.9
+2025-01-15,P004,Bottled Water 1.5L,Beverages,41,36.9
+2025-01-16,P004,Bottled Water 1.5L,Beverages,34,30.6
+2025-01-17,P004,Bottled Water 1.5L,Beverages,37,33.3
+2025-01-18,P004,Bottled Water 1.5L,Beverages,42,37.8
+2025-01-19,P004,Bottled Water 1.5L,Beverages,45,40.5
+2025-01-20,P004,Bottled Water 1.5L,Beverages,37,33.3
+2025-01-21,P004,Bottled Water 1.5L,Beverages,45,40.5
+2025-01-22,P004,Bottled Water 1.5L,Beverages,40,36.0
+2025-01-23,P004,Bottled Water 1.5L,Beverages,39,35.1
+2025-01-24,P004,Bottled Water 1.5L,Beverages,46,41.4
+2025-01-25,P004,Bottled Water 1.5L,Beverages,52,46.8
+2025-01-26,P004,Bottled Water 1.5L,Beverages,56,50.4
+2025-01-27,P004,Bottled Water 1.5L,Beverages,45,40.5
+2025-01-28,P004,Bottled Water 1.5L,Beverages,32,28.8
+2025-01-29,P004,Bottled Water 1.5L,Beverages,35,31.5
+2025-01-30,P004,Bottled Water 1.5L,Beverages,35,31.5
+2025-01-31,P004,Bottled Water 1.5L,Beverages,39,35.1
+2025-02-01,P004,Bottled Water 1.5L,Beverages,52,46.8
+2025-02-02,P004,Bottled Water 1.5L,Beverages,54,48.6
+2025-02-03,P004,Bottled Water 1.5L,Beverages,38,34.2
+2025-02-04,P004,Bottled Water 1.5L,Beverages,40,36.0
+2025-02-05,P004,Bottled Water 1.5L,Beverages,32,28.8
+2025-02-06,P004,Bottled Water 1.5L,Beverages,38,34.2
+2025-02-07,P004,Bottled Water 1.5L,Beverages,58,52.2
+2025-02-08,P004,Bottled Water 1.5L,Beverages,55,49.5
+2025-02-09,P004,Bottled Water 1.5L,Beverages,44,39.6
+2025-02-10,P004,Bottled Water 1.5L,Beverages,34,30.6
+2025-02-11,P004,Bottled Water 1.5L,Beverages,38,34.2
+2025-02-12,P004,Bottled Water 1.5L,Beverages,41,36.9
+2025-02-13,P004,Bottled Water 1.5L,Beverages,40,36.0
+2025-02-14,P004,Bottled Water 1.5L,Beverages,40,36.0
+2025-02-15,P004,Bottled Water 1.5L,Beverages,53,47.7
+2025-02-16,P004,Bottled Water 1.5L,Beverages,64,57.6
+2025-02-17,P004,Bottled Water 1.5L,Beverages,45,40.5
+2025-02-18,P004,Bottled Water 1.5L,Beverages,53,47.7
+2025-02-19,P004,Bottled Water 1.5L,Beverages,41,36.9
+2025-02-20,P004,Bottled Water 1.5L,Beverages,42,37.8
+2025-02-21,P004,Bottled Water 1.5L,Beverages,54,48.6
+2025-02-22,P004,Bottled Water 1.5L,Beverages,58,52.2
+2025-02-23,P004,Bottled Water 1.5L,Beverages,60,54.0
+2025-02-24,P004,Bottled Water 1.5L,Beverages,34,30.6
+2025-02-25,P004,Bottled Water 1.5L,Beverages,43,38.7
+2025-02-26,P004,Bottled Water 1.5L,Beverages,37,33.3
+2025-02-27,P004,Bottled Water 1.5L,Beverages,49,44.1
+2025-02-28,P004,Bottled Water 1.5L,Beverages,36,32.4
+2025-03-01,P004,Bottled Water 1.5L,Beverages,62,55.8
+2025-03-02,P004,Bottled Water 1.5L,Beverages,53,47.7
+2025-03-03,P004,Bottled Water 1.5L,Beverages,44,39.6
+2025-03-04,P004,Bottled Water 1.5L,Beverages,43,38.7
+2025-03-05,P004,Bottled Water 1.5L,Beverages,42,37.8
+2025-03-06,P004,Bottled Water 1.5L,Beverages,42,37.8
+2025-03-07,P004,Bottled Water 1.5L,Beverages,64,57.6
+2025-03-08,P004,Bottled Water 1.5L,Beverages,45,40.5
+2025-03-09,P004,Bottled Water 1.5L,Beverages,51,45.9
+2025-03-10,P004,Bottled Water 1.5L,Beverages,47,42.3
+2025-03-11,P004,Bottled Water 1.5L,Beverages,43,38.7
+2025-03-12,P004,Bottled Water 1.5L,Beverages,45,40.5
+2025-03-13,P004,Bottled Water 1.5L,Beverages,62,55.8
+2025-03-14,P004,Bottled Water 1.5L,Beverages,68,61.2
+2025-03-15,P004,Bottled Water 1.5L,Beverages,68,61.2
+2025-03-16,P004,Bottled Water 1.5L,Beverages,59,53.1
+2025-03-17,P004,Bottled Water 1.5L,Beverages,34,30.6
+2025-03-18,P004,Bottled Water 1.5L,Beverages,45,40.5
+2025-03-19,P004,Bottled Water 1.5L,Beverages,49,44.1
+2025-03-20,P004,Bottled Water 1.5L,Beverages,44,39.6
+2025-03-21,P004,Bottled Water 1.5L,Beverages,63,56.7
+2025-03-22,P004,Bottled Water 1.5L,Beverages,64,57.6
+2025-03-23,P004,Bottled Water 1.5L,Beverages,52,46.8
+2025-03-24,P004,Bottled Water 1.5L,Beverages,54,48.6
+2025-03-25,P004,Bottled Water 1.5L,Beverages,59,53.1
+2025-03-26,P004,Bottled Water 1.5L,Beverages,45,40.5
+2025-03-27,P004,Bottled Water 1.5L,Beverages,48,43.2
+2025-03-28,P004,Bottled Water 1.5L,Beverages,62,55.8
+2025-03-29,P004,Bottled Water 1.5L,Beverages,75,67.5
+2025-03-30,P004,Bottled Water 1.5L,Beverages,78,70.2
+2025-03-31,P004,Bottled Water 1.5L,Beverages,54,48.6
+2025-04-01,P004,Bottled Water 1.5L,Beverages,43,38.7
+2025-04-02,P004,Bottled Water 1.5L,Beverages,54,48.6
+2025-04-03,P004,Bottled Water 1.5L,Beverages,65,58.5
+2025-04-04,P004,Bottled Water 1.5L,Beverages,59,53.1
+2025-04-05,P004,Bottled Water 1.5L,Beverages,65,58.5
+2025-04-06,P004,Bottled Water 1.5L,Beverages,60,54.0
+2025-04-07,P004,Bottled Water 1.5L,Beverages,41,36.9
+2025-04-08,P004,Bottled Water 1.5L,Beverages,55,49.5
+2025-04-09,P004,Bottled Water 1.5L,Beverages,56,50.4
+2025-04-10,P004,Bottled Water 1.5L,Beverages,58,52.2
+2025-04-11,P004,Bottled Water 1.5L,Beverages,63,56.7
+2025-04-12,P004,Bottled Water 1.5L,Beverages,64,57.6
+2025-04-13,P004,Bottled Water 1.5L,Beverages,59,53.1
+2025-04-14,P004,Bottled Water 1.5L,Beverages,56,50.4
+2025-04-15,P004,Bottled Water 1.5L,Beverages,48,43.2
+2025-04-16,P004,Bottled Water 1.5L,Beverages,53,47.7
+2025-04-17,P004,Bottled Water 1.5L,Beverages,62,55.8
+2025-04-18,P004,Bottled Water 1.5L,Beverages,76,68.4
+2025-04-19,P004,Bottled Water 1.5L,Beverages,72,64.8
+2025-04-20,P004,Bottled Water 1.5L,Beverages,73,65.7
+2025-04-21,P004,Bottled Water 1.5L,Beverages,49,44.1
+2025-04-22,P004,Bottled Water 1.5L,Beverages,56,50.4
+2025-04-23,P004,Bottled Water 1.5L,Beverages,62,55.8
+2025-04-24,P004,Bottled Water 1.5L,Beverages,67,60.3
+2025-04-25,P004,Bottled Water 1.5L,Beverages,61,54.9
+2025-04-26,P004,Bottled Water 1.5L,Beverages,84,75.6
+2025-04-27,P004,Bottled Water 1.5L,Beverages,71,63.9
+2025-04-28,P004,Bottled Water 1.5L,Beverages,67,60.3
+2025-04-29,P004,Bottled Water 1.5L,Beverages,65,58.5
+2025-04-30,P004,Bottled Water 1.5L,Beverages,64,57.6
+2025-05-01,P004,Bottled Water 1.5L,Beverages,73,65.7
+2025-05-02,P004,Bottled Water 1.5L,Beverages,73,65.7
+2025-05-03,P004,Bottled Water 1.5L,Beverages,83,74.7
+2025-05-04,P004,Bottled Water 1.5L,Beverages,96,86.4
+2025-05-05,P004,Bottled Water 1.5L,Beverages,61,54.9
+2025-05-06,P004,Bottled Water 1.5L,Beverages,67,60.3
+2025-05-07,P004,Bottled Water 1.5L,Beverages,59,53.1
+2025-05-08,P004,Bottled Water 1.5L,Beverages,93,83.7
+2025-05-09,P004,Bottled Water 1.5L,Beverages,71,63.9
+2025-05-10,P004,Bottled Water 1.5L,Beverages,99,89.1
+2025-05-11,P004,Bottled Water 1.5L,Beverages,78,70.2
+2025-05-12,P004,Bottled Water 1.5L,Beverages,62,55.8
+2025-05-13,P004,Bottled Water 1.5L,Beverages,78,70.2
+2025-05-14,P004,Bottled Water 1.5L,Beverages,77,69.3
+2025-05-15,P004,Bottled Water 1.5L,Beverages,68,61.2
+2025-05-16,P004,Bottled Water 1.5L,Beverages,83,74.7
+2025-05-17,P004,Bottled Water 1.5L,Beverages,100,90.0
+2025-05-18,P004,Bottled Water 1.5L,Beverages,77,69.3
+2025-05-19,P004,Bottled Water 1.5L,Beverages,66,59.4
+2025-05-20,P004,Bottled Water 1.5L,Beverages,66,59.4
+2025-05-21,P004,Bottled Water 1.5L,Beverages,68,61.2
+2025-05-22,P004,Bottled Water 1.5L,Beverages,74,66.6
+2025-05-23,P004,Bottled Water 1.5L,Beverages,69,62.1
+2025-05-24,P004,Bottled Water 1.5L,Beverages,108,97.2
+2025-05-25,P004,Bottled Water 1.5L,Beverages,77,69.3
+2025-05-26,P004,Bottled Water 1.5L,Beverages,72,64.8
+2025-05-27,P004,Bottled Water 1.5L,Beverages,70,63.0
+2025-05-28,P004,Bottled Water 1.5L,Beverages,81,72.9
+2025-05-29,P004,Bottled Water 1.5L,Beverages,71,63.9
+2025-05-30,P004,Bottled Water 1.5L,Beverages,82,73.8
+2025-05-31,P004,Bottled Water 1.5L,Beverages,104,93.6
+2025-06-01,P004,Bottled Water 1.5L,Beverages,101,90.9
+2025-06-02,P004,Bottled Water 1.5L,Beverages,67,60.3
+2025-06-03,P004,Bottled Water 1.5L,Beverages,84,75.6
+2025-06-04,P004,Bottled Water 1.5L,Beverages,70,63.0
+2025-06-05,P004,Bottled Water 1.5L,Beverages,86,77.4
+2025-06-06,P004,Bottled Water 1.5L,Beverages,93,83.7
+2025-06-07,P004,Bottled Water 1.5L,Beverages,117,105.3
+2025-06-08,P004,Bottled Water 1.5L,Beverages,97,87.3
+2025-06-09,P004,Bottled Water 1.5L,Beverages,75,67.5
+2025-06-10,P004,Bottled Water 1.5L,Beverages,71,63.9
+2025-06-11,P004,Bottled Water 1.5L,Beverages,81,72.9
+2025-06-12,P004,Bottled Water 1.5L,Beverages,79,71.1
+2025-06-13,P004,Bottled Water 1.5L,Beverages,100,90.0
+2025-06-14,P004,Bottled Water 1.5L,Beverages,107,96.3
+2025-06-15,P004,Bottled Water 1.5L,Beverages,87,78.3
+2025-06-16,P004,Bottled Water 1.5L,Beverages,66,59.4
+2025-06-17,P004,Bottled Water 1.5L,Beverages,68,61.2
+2025-06-18,P004,Bottled Water 1.5L,Beverages,86,77.4
+2025-06-19,P004,Bottled Water 1.5L,Beverages,75,67.5
+2025-06-20,P004,Bottled Water 1.5L,Beverages,75,67.5
+2025-06-21,P004,Bottled Water 1.5L,Beverages,102,91.8
+2025-06-22,P004,Bottled Water 1.5L,Beverages,97,87.3
+2025-06-23,P004,Bottled Water 1.5L,Beverages,73,65.7
+2025-06-24,P004,Bottled Water 1.5L,Beverages,72,64.8
+2025-06-25,P004,Bottled Water 1.5L,Beverages,84,75.6
+2025-06-26,P004,Bottled Water 1.5L,Beverages,88,79.2
+2025-06-27,P004,Bottled Water 1.5L,Beverages,89,80.1
+2025-06-28,P004,Bottled Water 1.5L,Beverages,106,95.4
+2025-06-29,P004,Bottled Water 1.5L,Beverages,92,82.8
+2025-06-30,P004,Bottled Water 1.5L,Beverages,68,61.2
+2025-07-01,P004,Bottled Water 1.5L,Beverages,71,63.9
+2025-07-02,P004,Bottled Water 1.5L,Beverages,75,67.5
+2025-07-03,P004,Bottled Water 1.5L,Beverages,90,81.0
+2025-07-04,P004,Bottled Water 1.5L,Beverages,81,72.9
+2025-07-05,P004,Bottled Water 1.5L,Beverages,102,91.8
+2025-07-06,P004,Bottled Water 1.5L,Beverages,106,95.4
+2025-07-07,P004,Bottled Water 1.5L,Beverages,92,82.8
+2025-07-08,P004,Bottled Water 1.5L,Beverages,97,87.3
+2025-07-09,P004,Bottled Water 1.5L,Beverages,96,86.4
+2025-07-10,P004,Bottled Water 1.5L,Beverages,80,72.0
+2025-07-11,P004,Bottled Water 1.5L,Beverages,97,87.3
+2025-07-12,P004,Bottled Water 1.5L,Beverages,113,101.7
+2025-07-13,P004,Bottled Water 1.5L,Beverages,108,97.2
+2025-07-14,P004,Bottled Water 1.5L,Beverages,94,84.6
+2025-07-15,P004,Bottled Water 1.5L,Beverages,66,59.4
+2025-07-16,P004,Bottled Water 1.5L,Beverages,89,80.1
+2025-07-17,P004,Bottled Water 1.5L,Beverages,108,97.2
+2025-07-18,P004,Bottled Water 1.5L,Beverages,103,92.7
+2025-07-19,P004,Bottled Water 1.5L,Beverages,106,95.4
+2025-07-20,P004,Bottled Water 1.5L,Beverages,104,93.6
+2025-07-21,P004,Bottled Water 1.5L,Beverages,92,82.8
+2025-07-22,P004,Bottled Water 1.5L,Beverages,68,61.2
+2025-07-23,P004,Bottled Water 1.5L,Beverages,71,63.9
+2025-07-24,P004,Bottled Water 1.5L,Beverages,89,80.1
+2025-07-25,P004,Bottled Water 1.5L,Beverages,78,70.2
+2025-07-26,P004,Bottled Water 1.5L,Beverages,114,102.6
+2025-07-27,P004,Bottled Water 1.5L,Beverages,97,87.3
+2025-07-28,P004,Bottled Water 1.5L,Beverages,79,71.1
+2025-07-29,P004,Bottled Water 1.5L,Beverages,95,85.5
+2025-07-30,P004,Bottled Water 1.5L,Beverages,84,75.6
+2025-07-31,P004,Bottled Water 1.5L,Beverages,75,67.5
+2025-08-01,P004,Bottled Water 1.5L,Beverages,59,53.1
+2025-08-02,P004,Bottled Water 1.5L,Beverages,99,89.1
+2025-08-03,P004,Bottled Water 1.5L,Beverages,109,98.1
+2025-08-04,P004,Bottled Water 1.5L,Beverages,72,64.8
+2025-08-05,P004,Bottled Water 1.5L,Beverages,71,63.9
+2025-08-06,P004,Bottled Water 1.5L,Beverages,71,63.9
+2025-08-07,P004,Bottled Water 1.5L,Beverages,94,84.6
+2025-08-08,P004,Bottled Water 1.5L,Beverages,117,105.3
+2025-08-09,P004,Bottled Water 1.5L,Beverages,92,82.8
+2025-08-10,P004,Bottled Water 1.5L,Beverages,80,72.0
+2025-08-11,P004,Bottled Water 1.5L,Beverages,85,76.5
+2025-08-12,P004,Bottled Water 1.5L,Beverages,65,58.5
+2025-08-13,P004,Bottled Water 1.5L,Beverages,85,76.5
+2025-08-14,P004,Bottled Water 1.5L,Beverages,67,60.3
+2025-08-15,P004,Bottled Water 1.5L,Beverages,88,79.2
+2025-08-16,P004,Bottled Water 1.5L,Beverages,90,81.0
+2025-08-17,P004,Bottled Water 1.5L,Beverages,81,72.9
+2025-08-18,P004,Bottled Water 1.5L,Beverages,71,63.9
+2025-08-19,P004,Bottled Water 1.5L,Beverages,72,64.8
+2025-08-20,P004,Bottled Water 1.5L,Beverages,70,63.0
+2025-08-21,P004,Bottled Water 1.5L,Beverages,74,66.6
+2025-08-22,P004,Bottled Water 1.5L,Beverages,83,74.7
+2025-08-23,P004,Bottled Water 1.5L,Beverages,99,89.1
+2025-08-24,P004,Bottled Water 1.5L,Beverages,102,91.8
+2025-08-25,P004,Bottled Water 1.5L,Beverages,66,59.4
+2025-08-26,P004,Bottled Water 1.5L,Beverages,69,62.1
+2025-08-27,P004,Bottled Water 1.5L,Beverages,77,69.3
+2025-08-28,P004,Bottled Water 1.5L,Beverages,79,71.1
+2025-08-29,P004,Bottled Water 1.5L,Beverages,90,81.0
+2025-08-30,P004,Bottled Water 1.5L,Beverages,90,81.0
+2025-08-31,P004,Bottled Water 1.5L,Beverages,84,75.6
+2025-09-01,P004,Bottled Water 1.5L,Beverages,73,65.7
+2025-09-02,P004,Bottled Water 1.5L,Beverages,65,58.5
+2025-09-03,P004,Bottled Water 1.5L,Beverages,77,69.3
+2025-09-04,P004,Bottled Water 1.5L,Beverages,92,82.8
+2025-09-05,P004,Bottled Water 1.5L,Beverages,69,62.1
+2025-09-06,P004,Bottled Water 1.5L,Beverages,113,101.7
+2025-09-07,P004,Bottled Water 1.5L,Beverages,91,81.9
+2025-09-08,P004,Bottled Water 1.5L,Beverages,59,53.1
+2025-09-09,P004,Bottled Water 1.5L,Beverages,58,52.2
+2025-09-10,P004,Bottled Water 1.5L,Beverages,70,63.0
+2025-09-11,P004,Bottled Water 1.5L,Beverages,69,62.1
+2025-09-12,P004,Bottled Water 1.5L,Beverages,92,82.8
+2025-09-13,P004,Bottled Water 1.5L,Beverages,97,87.3
+2025-09-14,P004,Bottled Water 1.5L,Beverages,79,71.1
+2025-09-15,P004,Bottled Water 1.5L,Beverages,67,60.3
+2025-09-16,P004,Bottled Water 1.5L,Beverages,66,59.4
+2025-09-17,P004,Bottled Water 1.5L,Beverages,66,59.4
+2025-09-18,P004,Bottled Water 1.5L,Beverages,74,66.6
+2025-09-19,P004,Bottled Water 1.5L,Beverages,80,72.0
+2025-09-20,P004,Bottled Water 1.5L,Beverages,104,93.6
+2025-09-21,P004,Bottled Water 1.5L,Beverages,83,74.7
+2025-09-22,P004,Bottled Water 1.5L,Beverages,64,57.6
+2025-09-23,P004,Bottled Water 1.5L,Beverages,65,58.5
+2025-09-24,P004,Bottled Water 1.5L,Beverages,49,44.1
+2025-09-25,P004,Bottled Water 1.5L,Beverages,67,60.3
+2025-09-26,P004,Bottled Water 1.5L,Beverages,70,63.0
+2025-09-27,P004,Bottled Water 1.5L,Beverages,89,80.1
+2025-09-28,P004,Bottled Water 1.5L,Beverages,77,69.3
+2025-09-29,P004,Bottled Water 1.5L,Beverages,63,56.7
+2025-09-30,P004,Bottled Water 1.5L,Beverages,60,54.0
+2025-10-01,P004,Bottled Water 1.5L,Beverages,67,60.3
+2025-10-02,P004,Bottled Water 1.5L,Beverages,72,64.8
+2025-10-03,P004,Bottled Water 1.5L,Beverages,55,49.5
+2025-10-04,P004,Bottled Water 1.5L,Beverages,80,72.0
+2025-10-05,P004,Bottled Water 1.5L,Beverages,73,65.7
+2025-10-06,P004,Bottled Water 1.5L,Beverages,48,43.2
+2025-10-07,P004,Bottled Water 1.5L,Beverages,54,48.6
+2025-10-08,P004,Bottled Water 1.5L,Beverages,59,53.1
+2025-10-09,P004,Bottled Water 1.5L,Beverages,71,63.9
+2025-10-10,P004,Bottled Water 1.5L,Beverages,73,65.7
+2025-10-11,P004,Bottled Water 1.5L,Beverages,81,72.9
+2025-10-12,P004,Bottled Water 1.5L,Beverages,71,63.9
+2025-10-13,P004,Bottled Water 1.5L,Beverages,67,60.3
+2025-10-14,P004,Bottled Water 1.5L,Beverages,59,53.1
+2025-10-15,P004,Bottled Water 1.5L,Beverages,54,48.6
+2025-10-16,P004,Bottled Water 1.5L,Beverages,74,66.6
+2025-10-17,P004,Bottled Water 1.5L,Beverages,56,50.4
+2025-10-18,P004,Bottled Water 1.5L,Beverages,74,66.6
+2025-10-19,P004,Bottled Water 1.5L,Beverages,70,63.0
+2025-10-20,P004,Bottled Water 1.5L,Beverages,47,42.3
+2025-10-21,P004,Bottled Water 1.5L,Beverages,49,44.1
+2025-10-22,P004,Bottled Water 1.5L,Beverages,60,54.0
+2025-10-23,P004,Bottled Water 1.5L,Beverages,61,54.9
+2025-10-24,P004,Bottled Water 1.5L,Beverages,61,54.9
+2025-10-25,P004,Bottled Water 1.5L,Beverages,73,65.7
+2025-10-26,P004,Bottled Water 1.5L,Beverages,57,51.3
+2025-10-27,P004,Bottled Water 1.5L,Beverages,57,51.3
+2025-10-28,P004,Bottled Water 1.5L,Beverages,62,55.8
+2025-10-29,P004,Bottled Water 1.5L,Beverages,46,41.4
+2025-10-30,P004,Bottled Water 1.5L,Beverages,54,48.6
+2025-10-31,P004,Bottled Water 1.5L,Beverages,47,42.3
+2025-11-01,P004,Bottled Water 1.5L,Beverages,76,68.4
+2025-11-02,P004,Bottled Water 1.5L,Beverages,65,58.5
+2025-11-03,P004,Bottled Water 1.5L,Beverages,50,45.0
+2025-11-04,P004,Bottled Water 1.5L,Beverages,56,50.4
+2025-11-05,P004,Bottled Water 1.5L,Beverages,42,37.8
+2025-11-06,P004,Bottled Water 1.5L,Beverages,63,56.7
+2025-11-07,P004,Bottled Water 1.5L,Beverages,67,60.3
+2025-11-08,P004,Bottled Water 1.5L,Beverages,67,60.3
+2025-11-09,P004,Bottled Water 1.5L,Beverages,73,65.7
+2025-11-10,P004,Bottled Water 1.5L,Beverages,33,29.7
+2025-11-11,P004,Bottled Water 1.5L,Beverages,54,48.6
+2025-11-12,P004,Bottled Water 1.5L,Beverages,39,35.1
+2025-11-13,P004,Bottled Water 1.5L,Beverages,40,36.0
+2025-11-14,P004,Bottled Water 1.5L,Beverages,63,56.7
+2025-11-15,P004,Bottled Water 1.5L,Beverages,49,44.1
+2025-11-16,P004,Bottled Water 1.5L,Beverages,62,55.8
+2025-11-17,P004,Bottled Water 1.5L,Beverages,56,50.4
+2025-11-18,P004,Bottled Water 1.5L,Beverages,41,36.9
+2025-11-19,P004,Bottled Water 1.5L,Beverages,51,45.9
+2025-11-20,P004,Bottled Water 1.5L,Beverages,52,46.8
+2025-11-21,P004,Bottled Water 1.5L,Beverages,66,59.4
+2025-11-22,P004,Bottled Water 1.5L,Beverages,66,59.4
+2025-11-23,P004,Bottled Water 1.5L,Beverages,60,54.0
+2025-11-24,P004,Bottled Water 1.5L,Beverages,49,44.1
+2025-11-25,P004,Bottled Water 1.5L,Beverages,33,29.7
+2025-11-26,P004,Bottled Water 1.5L,Beverages,37,33.3
+2025-11-27,P004,Bottled Water 1.5L,Beverages,42,37.8
+2025-11-28,P004,Bottled Water 1.5L,Beverages,40,36.0
+2025-11-29,P004,Bottled Water 1.5L,Beverages,58,52.2
+2025-11-30,P004,Bottled Water 1.5L,Beverages,51,45.9
+2025-12-01,P004,Bottled Water 1.5L,Beverages,39,35.1
+2025-12-02,P004,Bottled Water 1.5L,Beverages,37,33.3
+2025-12-03,P004,Bottled Water 1.5L,Beverages,38,34.2
+2025-12-04,P004,Bottled Water 1.5L,Beverages,50,45.0
+2025-12-05,P004,Bottled Water 1.5L,Beverages,55,49.5
+2025-12-06,P004,Bottled Water 1.5L,Beverages,56,50.4
+2025-12-07,P004,Bottled Water 1.5L,Beverages,46,41.4
+2025-12-08,P004,Bottled Water 1.5L,Beverages,49,44.1
+2025-12-09,P004,Bottled Water 1.5L,Beverages,48,43.2
+2025-12-10,P004,Bottled Water 1.5L,Beverages,49,44.1
+2025-12-11,P004,Bottled Water 1.5L,Beverages,36,32.4
+2025-12-12,P004,Bottled Water 1.5L,Beverages,55,49.5
+2025-12-13,P004,Bottled Water 1.5L,Beverages,56,50.4
+2025-12-14,P004,Bottled Water 1.5L,Beverages,54,48.6
+2025-12-15,P004,Bottled Water 1.5L,Beverages,38,34.2
+2025-12-16,P004,Bottled Water 1.5L,Beverages,46,41.4
+2025-12-17,P004,Bottled Water 1.5L,Beverages,42,37.8
+2025-12-18,P004,Bottled Water 1.5L,Beverages,48,43.2
+2025-12-19,P004,Bottled Water 1.5L,Beverages,48,43.2
+2025-12-20,P004,Bottled Water 1.5L,Beverages,58,52.2
+2025-12-21,P004,Bottled Water 1.5L,Beverages,50,45.0
+2025-12-22,P004,Bottled Water 1.5L,Beverages,35,31.5
+2025-12-23,P004,Bottled Water 1.5L,Beverages,37,33.3
+2025-12-24,P004,Bottled Water 1.5L,Beverages,44,39.6
+2025-12-25,P004,Bottled Water 1.5L,Beverages,47,42.3
+2025-12-26,P004,Bottled Water 1.5L,Beverages,44,39.6
+2025-12-27,P004,Bottled Water 1.5L,Beverages,57,51.3
+2025-12-28,P004,Bottled Water 1.5L,Beverages,49,44.1
+2025-12-29,P004,Bottled Water 1.5L,Beverages,41,36.9
+2025-12-30,P004,Bottled Water 1.5L,Beverages,36,32.4
+2025-12-31,P004,Bottled Water 1.5L,Beverages,41,36.9
+2026-01-01,P004,Bottled Water 1.5L,Beverages,51,45.9
+2026-01-02,P004,Bottled Water 1.5L,Beverages,46,41.4
+2026-01-03,P004,Bottled Water 1.5L,Beverages,50,45.0
+2026-01-04,P004,Bottled Water 1.5L,Beverages,44,39.6
+2026-01-05,P004,Bottled Water 1.5L,Beverages,37,33.3
+2026-01-06,P004,Bottled Water 1.5L,Beverages,51,45.9
+2026-01-07,P004,Bottled Water 1.5L,Beverages,30,27.0
+2026-01-08,P004,Bottled Water 1.5L,Beverages,44,39.6
+2026-01-09,P004,Bottled Water 1.5L,Beverages,47,42.3
+2026-01-10,P004,Bottled Water 1.5L,Beverages,55,49.5
+2026-01-11,P004,Bottled Water 1.5L,Beverages,52,46.8
+2026-01-12,P004,Bottled Water 1.5L,Beverages,41,36.9
+2026-01-13,P004,Bottled Water 1.5L,Beverages,46,41.4
+2026-01-14,P004,Bottled Water 1.5L,Beverages,32,28.8
+2026-01-15,P004,Bottled Water 1.5L,Beverages,45,40.5
+2026-01-16,P004,Bottled Water 1.5L,Beverages,37,33.3
+2026-01-17,P004,Bottled Water 1.5L,Beverages,45,40.5
+2026-01-18,P004,Bottled Water 1.5L,Beverages,51,45.9
+2026-01-19,P004,Bottled Water 1.5L,Beverages,42,37.8
+2026-01-20,P004,Bottled Water 1.5L,Beverages,36,32.4
+2026-01-21,P004,Bottled Water 1.5L,Beverages,40,36.0
+2026-01-22,P004,Bottled Water 1.5L,Beverages,38,34.2
+2026-01-23,P004,Bottled Water 1.5L,Beverages,55,49.5
+2026-01-24,P004,Bottled Water 1.5L,Beverages,54,48.6
+2026-01-25,P004,Bottled Water 1.5L,Beverages,40,36.0
+2026-01-26,P004,Bottled Water 1.5L,Beverages,39,35.1
+2026-01-27,P004,Bottled Water 1.5L,Beverages,47,42.3
+2026-01-28,P004,Bottled Water 1.5L,Beverages,33,29.7
+2026-01-29,P004,Bottled Water 1.5L,Beverages,43,38.7
+2026-01-30,P004,Bottled Water 1.5L,Beverages,51,45.9
+2026-01-31,P004,Bottled Water 1.5L,Beverages,50,45.0
+2026-02-01,P004,Bottled Water 1.5L,Beverages,69,62.1
+2026-02-02,P004,Bottled Water 1.5L,Beverages,40,36.0
+2026-02-03,P004,Bottled Water 1.5L,Beverages,36,32.4
+2026-02-04,P004,Bottled Water 1.5L,Beverages,49,44.1
+2026-02-05,P004,Bottled Water 1.5L,Beverages,54,48.6
+2026-02-06,P004,Bottled Water 1.5L,Beverages,49,44.1
+2026-02-07,P004,Bottled Water 1.5L,Beverages,62,55.8
+2026-02-08,P004,Bottled Water 1.5L,Beverages,54,48.6
+2026-02-09,P004,Bottled Water 1.5L,Beverages,50,45.0
+2026-02-10,P004,Bottled Water 1.5L,Beverages,38,34.2
+2026-02-11,P004,Bottled Water 1.5L,Beverages,39,35.1
+2026-02-12,P004,Bottled Water 1.5L,Beverages,41,36.9
+2026-02-13,P004,Bottled Water 1.5L,Beverages,55,49.5
+2026-02-14,P004,Bottled Water 1.5L,Beverages,63,56.7
+2026-02-15,P004,Bottled Water 1.5L,Beverages,45,40.5
+2026-02-16,P004,Bottled Water 1.5L,Beverages,25,22.5
+2026-02-17,P004,Bottled Water 1.5L,Beverages,30,27.0
+2026-02-18,P004,Bottled Water 1.5L,Beverages,43,38.7
+2026-02-19,P004,Bottled Water 1.5L,Beverages,45,40.5
+2026-02-20,P004,Bottled Water 1.5L,Beverages,52,46.8
+2026-02-21,P004,Bottled Water 1.5L,Beverages,59,53.1
+2026-02-22,P004,Bottled Water 1.5L,Beverages,57,51.3
+2026-02-23,P004,Bottled Water 1.5L,Beverages,48,43.2
+2026-02-24,P004,Bottled Water 1.5L,Beverages,45,40.5
+2026-02-25,P004,Bottled Water 1.5L,Beverages,51,45.9
+2026-02-26,P004,Bottled Water 1.5L,Beverages,56,50.4
+2026-02-27,P004,Bottled Water 1.5L,Beverages,58,52.2
+2026-02-28,P004,Bottled Water 1.5L,Beverages,61,54.9
+2026-03-01,P004,Bottled Water 1.5L,Beverages,82,73.8
+2026-03-02,P004,Bottled Water 1.5L,Beverages,52,46.8
+2026-03-03,P004,Bottled Water 1.5L,Beverages,40,36.0
+2026-03-04,P004,Bottled Water 1.5L,Beverages,49,44.1
+2026-03-05,P004,Bottled Water 1.5L,Beverages,60,54.0
+2026-03-06,P004,Bottled Water 1.5L,Beverages,62,55.8
+2026-03-07,P004,Bottled Water 1.5L,Beverages,46,41.4
+2026-03-08,P004,Bottled Water 1.5L,Beverages,79,71.1
+2026-03-09,P004,Bottled Water 1.5L,Beverages,38,34.2
+2026-03-10,P004,Bottled Water 1.5L,Beverages,51,45.9
+2026-03-11,P004,Bottled Water 1.5L,Beverages,53,47.7
+2026-03-12,P004,Bottled Water 1.5L,Beverages,64,57.6
+2026-03-13,P004,Bottled Water 1.5L,Beverages,60,54.0
+2026-03-14,P004,Bottled Water 1.5L,Beverages,71,63.9
+2026-03-15,P004,Bottled Water 1.5L,Beverages,48,43.2
+2026-03-16,P004,Bottled Water 1.5L,Beverages,54,48.6
+2026-03-17,P004,Bottled Water 1.5L,Beverages,58,52.2
+2026-03-18,P004,Bottled Water 1.5L,Beverages,60,54.0
+2026-03-19,P004,Bottled Water 1.5L,Beverages,47,42.3
+2026-03-20,P004,Bottled Water 1.5L,Beverages,54,48.6
+2026-03-21,P004,Bottled Water 1.5L,Beverages,62,55.8
+2026-03-22,P004,Bottled Water 1.5L,Beverages,57,51.3
+2026-03-23,P004,Bottled Water 1.5L,Beverages,66,59.4
+2026-03-24,P004,Bottled Water 1.5L,Beverages,52,46.8
+2026-03-25,P004,Bottled Water 1.5L,Beverages,46,41.4
+2026-03-26,P004,Bottled Water 1.5L,Beverages,73,65.7
+2026-03-27,P004,Bottled Water 1.5L,Beverages,59,53.1
+2026-03-28,P004,Bottled Water 1.5L,Beverages,75,67.5
+2026-03-29,P004,Bottled Water 1.5L,Beverages,71,63.9
+2026-03-30,P004,Bottled Water 1.5L,Beverages,53,47.7
+2026-03-31,P004,Bottled Water 1.5L,Beverages,52,46.8
+2026-04-01,P004,Bottled Water 1.5L,Beverages,58,52.2
+2026-04-02,P004,Bottled Water 1.5L,Beverages,72,64.8
+2026-04-03,P004,Bottled Water 1.5L,Beverages,42,37.8
+2026-04-04,P004,Bottled Water 1.5L,Beverages,68,61.2
+2026-04-05,P004,Bottled Water 1.5L,Beverages,77,69.3
+2026-04-06,P004,Bottled Water 1.5L,Beverages,49,44.1
+2026-04-07,P004,Bottled Water 1.5L,Beverages,56,50.4
+2026-04-08,P004,Bottled Water 1.5L,Beverages,62,55.8
+2026-04-09,P004,Bottled Water 1.5L,Beverages,60,54.0
+2026-04-10,P004,Bottled Water 1.5L,Beverages,87,78.3
+2026-04-11,P004,Bottled Water 1.5L,Beverages,92,82.8
+2026-04-12,P004,Bottled Water 1.5L,Beverages,80,72.0
+2026-04-13,P004,Bottled Water 1.5L,Beverages,53,47.7
+2026-04-14,P004,Bottled Water 1.5L,Beverages,64,57.6
+2026-04-15,P004,Bottled Water 1.5L,Beverages,52,46.8
+2026-04-16,P004,Bottled Water 1.5L,Beverages,68,61.2
+2026-04-17,P004,Bottled Water 1.5L,Beverages,72,64.8
+2026-04-18,P004,Bottled Water 1.5L,Beverages,69,62.1
+2026-04-19,P004,Bottled Water 1.5L,Beverages,83,74.7
+2026-04-20,P004,Bottled Water 1.5L,Beverages,48,43.2
+2026-04-21,P004,Bottled Water 1.5L,Beverages,68,61.2
+2026-04-22,P004,Bottled Water 1.5L,Beverages,69,62.1
+2026-04-23,P004,Bottled Water 1.5L,Beverages,81,72.9
+2026-04-24,P004,Bottled Water 1.5L,Beverages,77,69.3
+2026-04-25,P004,Bottled Water 1.5L,Beverages,86,77.4
+2026-04-26,P004,Bottled Water 1.5L,Beverages,68,61.2
+2026-04-27,P004,Bottled Water 1.5L,Beverages,60,54.0
+2026-04-28,P004,Bottled Water 1.5L,Beverages,65,58.5
+2026-04-29,P004,Bottled Water 1.5L,Beverages,67,60.3
+2026-04-30,P004,Bottled Water 1.5L,Beverages,85,76.5
+2026-05-01,P004,Bottled Water 1.5L,Beverages,63,56.7
+2026-05-02,P004,Bottled Water 1.5L,Beverages,99,89.1
+2026-05-03,P004,Bottled Water 1.5L,Beverages,69,62.1
+2026-05-04,P004,Bottled Water 1.5L,Beverages,62,55.8
+2026-05-05,P004,Bottled Water 1.5L,Beverages,71,63.9
+2026-05-06,P004,Bottled Water 1.5L,Beverages,67,60.3
+2026-05-07,P004,Bottled Water 1.5L,Beverages,83,74.7
+2026-05-08,P004,Bottled Water 1.5L,Beverages,80,72.0
+2026-05-09,P004,Bottled Water 1.5L,Beverages,121,108.9
+2026-05-10,P004,Bottled Water 1.5L,Beverages,80,72.0
+2026-05-11,P004,Bottled Water 1.5L,Beverages,62,55.8
+2026-05-12,P004,Bottled Water 1.5L,Beverages,59,53.1
+2026-05-13,P004,Bottled Water 1.5L,Beverages,78,70.2
+2026-05-14,P004,Bottled Water 1.5L,Beverages,87,78.3
+2026-05-15,P004,Bottled Water 1.5L,Beverages,104,93.6
+2026-05-16,P004,Bottled Water 1.5L,Beverages,110,99.0
+2026-05-17,P004,Bottled Water 1.5L,Beverages,88,79.2
+2026-05-18,P004,Bottled Water 1.5L,Beverages,71,63.9
+2026-05-19,P004,Bottled Water 1.5L,Beverages,73,65.7
+2026-05-20,P004,Bottled Water 1.5L,Beverages,82,73.8
+2026-05-21,P004,Bottled Water 1.5L,Beverages,77,69.3
+2026-05-22,P004,Bottled Water 1.5L,Beverages,104,93.6
+2026-05-23,P004,Bottled Water 1.5L,Beverages,106,95.4
+2026-05-24,P004,Bottled Water 1.5L,Beverages,91,81.9
+2026-05-25,P004,Bottled Water 1.5L,Beverages,72,64.8
+2026-05-26,P004,Bottled Water 1.5L,Beverages,75,67.5
+2026-05-27,P004,Bottled Water 1.5L,Beverages,85,76.5
+2026-05-28,P004,Bottled Water 1.5L,Beverages,80,72.0
+2026-05-29,P004,Bottled Water 1.5L,Beverages,102,91.8
+2026-05-30,P004,Bottled Water 1.5L,Beverages,96,86.4
+2026-05-31,P004,Bottled Water 1.5L,Beverages,104,93.6
+2026-06-01,P004,Bottled Water 1.5L,Beverages,80,72.0
+2026-06-02,P004,Bottled Water 1.5L,Beverages,89,80.1
+2026-06-03,P004,Bottled Water 1.5L,Beverages,72,64.8
+2026-06-04,P004,Bottled Water 1.5L,Beverages,63,56.7
+2026-06-05,P004,Bottled Water 1.5L,Beverages,104,93.6
+2026-06-06,P004,Bottled Water 1.5L,Beverages,108,97.2
+2026-06-07,P004,Bottled Water 1.5L,Beverages,101,90.9
+2026-06-08,P004,Bottled Water 1.5L,Beverages,67,60.3
+2026-06-09,P004,Bottled Water 1.5L,Beverages,77,69.3
+2026-06-10,P004,Bottled Water 1.5L,Beverages,80,72.0
+2026-06-11,P004,Bottled Water 1.5L,Beverages,80,72.0
+2026-06-12,P004,Bottled Water 1.5L,Beverages,97,87.3
+2026-06-13,P004,Bottled Water 1.5L,Beverages,99,89.1
+2026-06-14,P004,Bottled Water 1.5L,Beverages,100,90.0
+2026-06-15,P004,Bottled Water 1.5L,Beverages,81,72.9
+2026-06-16,P004,Bottled Water 1.5L,Beverages,82,73.8
+2026-06-17,P004,Bottled Water 1.5L,Beverages,84,75.6
+2026-06-18,P004,Bottled Water 1.5L,Beverages,87,78.3
+2026-06-19,P004,Bottled Water 1.5L,Beverages,114,102.6
+2026-06-20,P004,Bottled Water 1.5L,Beverages,122,109.8
+2026-06-21,P004,Bottled Water 1.5L,Beverages,98,88.2
+2026-06-22,P004,Bottled Water 1.5L,Beverages,78,70.2
+2026-06-23,P004,Bottled Water 1.5L,Beverages,93,83.7
+2026-06-24,P004,Bottled Water 1.5L,Beverages,89,80.1
+2026-06-25,P004,Bottled Water 1.5L,Beverages,79,71.1
+2026-06-26,P004,Bottled Water 1.5L,Beverages,118,106.2
+2026-06-27,P004,Bottled Water 1.5L,Beverages,116,104.4
+2026-06-28,P004,Bottled Water 1.5L,Beverages,115,103.5
+2026-06-29,P004,Bottled Water 1.5L,Beverages,79,71.1
+2026-06-30,P004,Bottled Water 1.5L,Beverages,87,78.3
+2026-07-01,P004,Bottled Water 1.5L,Beverages,85,76.5
+2026-07-02,P004,Bottled Water 1.5L,Beverages,104,93.6
+2026-07-03,P004,Bottled Water 1.5L,Beverages,98,88.2
+2026-07-04,P004,Bottled Water 1.5L,Beverages,94,84.6
+2026-07-05,P004,Bottled Water 1.5L,Beverages,77,69.3
+2026-07-06,P004,Bottled Water 1.5L,Beverages,81,72.9
+2026-07-07,P004,Bottled Water 1.5L,Beverages,86,77.4
+2026-07-08,P004,Bottled Water 1.5L,Beverages,78,70.2
+2026-07-09,P004,Bottled Water 1.5L,Beverages,98,88.2
+2026-07-10,P004,Bottled Water 1.5L,Beverages,108,97.2
+2026-07-11,P004,Bottled Water 1.5L,Beverages,110,99.0
+2026-07-12,P004,Bottled Water 1.5L,Beverages,116,104.4
+2026-07-13,P004,Bottled Water 1.5L,Beverages,82,73.8
+2026-07-14,P004,Bottled Water 1.5L,Beverages,79,71.1
+2026-07-15,P004,Bottled Water 1.5L,Beverages,74,66.6
+2026-07-16,P004,Bottled Water 1.5L,Beverages,100,90.0
+2026-07-17,P004,Bottled Water 1.5L,Beverages,90,81.0
+2026-07-18,P004,Bottled Water 1.5L,Beverages,114,102.6
+2026-07-19,P004,Bottled Water 1.5L,Beverages,111,99.9
+2026-07-20,P004,Bottled Water 1.5L,Beverages,87,78.3
+2026-07-21,P004,Bottled Water 1.5L,Beverages,79,71.1
+2026-07-22,P004,Bottled Water 1.5L,Beverages,75,67.5
+2026-07-23,P004,Bottled Water 1.5L,Beverages,112,100.8
+2026-07-24,P004,Bottled Water 1.5L,Beverages,105,94.5
+2026-07-25,P004,Bottled Water 1.5L,Beverages,114,102.6
+2026-07-26,P004,Bottled Water 1.5L,Beverages,103,92.7
+2026-07-27,P004,Bottled Water 1.5L,Beverages,73,65.7
+2026-07-28,P004,Bottled Water 1.5L,Beverages,94,84.6
+2026-07-29,P004,Bottled Water 1.5L,Beverages,88,79.2
+2026-07-30,P004,Bottled Water 1.5L,Beverages,101,90.9
+2026-07-31,P004,Bottled Water 1.5L,Beverages,96,86.4
+2026-08-01,P004,Bottled Water 1.5L,Beverages,110,99.0
+2026-08-02,P004,Bottled Water 1.5L,Beverages,103,92.7
+2026-08-03,P004,Bottled Water 1.5L,Beverages,87,78.3
+2026-08-04,P004,Bottled Water 1.5L,Beverages,80,72.0
+2026-08-05,P004,Bottled Water 1.5L,Beverages,74,66.6
+2026-08-06,P004,Bottled Water 1.5L,Beverages,101,90.9
+2026-08-07,P004,Bottled Water 1.5L,Beverages,111,99.9
+2026-08-08,P004,Bottled Water 1.5L,Beverages,104,93.6
+2026-08-09,P004,Bottled Water 1.5L,Beverages,101,90.9
+2026-08-10,P004,Bottled Water 1.5L,Beverages,87,78.3
+2026-08-11,P004,Bottled Water 1.5L,Beverages,75,67.5
+2026-08-12,P004,Bottled Water 1.5L,Beverages,79,71.1
+2026-08-13,P004,Bottled Water 1.5L,Beverages,88,79.2
+2026-08-14,P004,Bottled Water 1.5L,Beverages,92,82.8
+2026-08-15,P004,Bottled Water 1.5L,Beverages,109,98.1
+2026-08-16,P004,Bottled Water 1.5L,Beverages,113,101.7
+2026-08-17,P004,Bottled Water 1.5L,Beverages,76,68.4
+2026-08-18,P004,Bottled Water 1.5L,Beverages,81,72.9
+2026-08-19,P004,Bottled Water 1.5L,Beverages,94,84.6
+2026-08-20,P004,Bottled Water 1.5L,Beverages,80,72.0
+2026-08-21,P004,Bottled Water 1.5L,Beverages,88,79.2
+2026-08-22,P004,Bottled Water 1.5L,Beverages,100,90.0
+2026-08-23,P004,Bottled Water 1.5L,Beverages,104,93.6
+2026-08-24,P004,Bottled Water 1.5L,Beverages,81,72.9
+2026-08-25,P004,Bottled Water 1.5L,Beverages,72,64.8
+2026-08-26,P004,Bottled Water 1.5L,Beverages,69,62.1
+2026-08-27,P004,Bottled Water 1.5L,Beverages,79,71.1
+2026-08-28,P004,Bottled Water 1.5L,Beverages,95,85.5
+2026-08-29,P004,Bottled Water 1.5L,Beverages,114,102.6
+2026-08-30,P004,Bottled Water 1.5L,Beverages,97,87.3
+2026-08-31,P004,Bottled Water 1.5L,Beverages,65,58.5
+2026-09-01,P004,Bottled Water 1.5L,Beverages,67,60.3
+2026-09-02,P004,Bottled Water 1.5L,Beverages,102,91.8
+2026-09-03,P004,Bottled Water 1.5L,Beverages,86,77.4
+2026-09-04,P004,Bottled Water 1.5L,Beverages,88,79.2
+2026-09-05,P004,Bottled Water 1.5L,Beverages,103,92.7
+2026-09-06,P004,Bottled Water 1.5L,Beverages,92,82.8
+2026-09-07,P004,Bottled Water 1.5L,Beverages,84,75.6
+2026-09-08,P004,Bottled Water 1.5L,Beverages,70,63.0
+2026-09-09,P004,Bottled Water 1.5L,Beverages,80,72.0
+2026-09-10,P004,Bottled Water 1.5L,Beverages,64,57.6
+2026-09-11,P004,Bottled Water 1.5L,Beverages,74,66.6
+2026-09-12,P004,Bottled Water 1.5L,Beverages,98,88.2
+2026-09-13,P004,Bottled Water 1.5L,Beverages,88,79.2
+2026-09-14,P004,Bottled Water 1.5L,Beverages,73,65.7
+2026-09-15,P004,Bottled Water 1.5L,Beverages,72,64.8
+2026-09-16,P004,Bottled Water 1.5L,Beverages,84,75.6
+2026-09-17,P004,Bottled Water 1.5L,Beverages,77,69.3
+2026-09-18,P004,Bottled Water 1.5L,Beverages,95,85.5
+2026-09-19,P004,Bottled Water 1.5L,Beverages,87,78.3
+2026-09-20,P004,Bottled Water 1.5L,Beverages,93,83.7
+2026-09-21,P004,Bottled Water 1.5L,Beverages,73,65.7
+2026-09-22,P004,Bottled Water 1.5L,Beverages,64,57.6
+2026-09-23,P004,Bottled Water 1.5L,Beverages,71,63.9
+2026-09-24,P004,Bottled Water 1.5L,Beverages,79,71.1
+2026-09-25,P004,Bottled Water 1.5L,Beverages,81,72.9
+2026-09-26,P004,Bottled Water 1.5L,Beverages,93,83.7
+2026-09-27,P004,Bottled Water 1.5L,Beverages,76,68.4
+2026-09-28,P004,Bottled Water 1.5L,Beverages,71,63.9
+2026-09-29,P004,Bottled Water 1.5L,Beverages,68,61.2
+2026-09-30,P004,Bottled Water 1.5L,Beverages,62,55.8
+2026-10-01,P004,Bottled Water 1.5L,Beverages,69,62.1
+2026-10-02,P004,Bottled Water 1.5L,Beverages,66,59.4
+2026-10-03,P004,Bottled Water 1.5L,Beverages,98,88.2
+2026-10-04,P004,Bottled Water 1.5L,Beverages,74,66.6
+2026-10-05,P004,Bottled Water 1.5L,Beverages,70,63.0
+2026-10-06,P004,Bottled Water 1.5L,Beverages,75,67.5
+2026-10-07,P004,Bottled Water 1.5L,Beverages,60,54.0
+2026-10-08,P004,Bottled Water 1.5L,Beverages,63,56.7
+2026-10-09,P004,Bottled Water 1.5L,Beverages,86,77.4
+2026-10-10,P004,Bottled Water 1.5L,Beverages,96,86.4
+2026-10-11,P004,Bottled Water 1.5L,Beverages,77,69.3
+2026-10-12,P004,Bottled Water 1.5L,Beverages,58,52.2
+2026-10-13,P004,Bottled Water 1.5L,Beverages,75,67.5
+2026-10-14,P004,Bottled Water 1.5L,Beverages,65,58.5
+2026-10-15,P004,Bottled Water 1.5L,Beverages,73,65.7
+2026-10-16,P004,Bottled Water 1.5L,Beverages,90,81.0
+2026-10-17,P004,Bottled Water 1.5L,Beverages,84,75.6
+2026-10-18,P004,Bottled Water 1.5L,Beverages,83,74.7
+2026-10-19,P004,Bottled Water 1.5L,Beverages,50,45.0
+2026-10-20,P004,Bottled Water 1.5L,Beverages,50,45.0
+2026-10-21,P004,Bottled Water 1.5L,Beverages,66,59.4
+2026-10-22,P004,Bottled Water 1.5L,Beverages,56,50.4
+2026-10-23,P004,Bottled Water 1.5L,Beverages,49,44.1
+2026-10-24,P004,Bottled Water 1.5L,Beverages,73,65.7
+2026-10-25,P004,Bottled Water 1.5L,Beverages,72,64.8
+2026-10-26,P004,Bottled Water 1.5L,Beverages,60,54.0
+2026-10-27,P004,Bottled Water 1.5L,Beverages,56,50.4
+2026-10-28,P004,Bottled Water 1.5L,Beverages,48,43.2
+2026-10-29,P004,Bottled Water 1.5L,Beverages,61,54.9
+2026-10-30,P004,Bottled Water 1.5L,Beverages,78,70.2
+2026-10-31,P004,Bottled Water 1.5L,Beverages,90,81.0
+2025-01-01,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-01-02,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-01-03,P005,Laundry Detergent 1kg,Household,20,130.0
+2025-01-04,P005,Laundry Detergent 1kg,Household,22,143.0
+2025-01-05,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-01-06,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-01-07,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-01-08,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-01-09,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-01-10,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-01-11,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-01-12,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-01-13,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-01-14,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-01-15,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-01-16,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-01-17,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-01-18,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-01-19,P005,Laundry Detergent 1kg,Household,20,130.0
+2025-01-20,P005,Laundry Detergent 1kg,Household,9,58.5
+2025-01-21,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-01-22,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-01-23,P005,Laundry Detergent 1kg,Household,8,52.0
+2025-01-24,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-01-25,P005,Laundry Detergent 1kg,Household,20,130.0
+2025-01-26,P005,Laundry Detergent 1kg,Household,21,136.5
+2025-01-27,P005,Laundry Detergent 1kg,Household,7,45.5
+2025-01-28,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-01-29,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-01-30,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-01-31,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-02-01,P005,Laundry Detergent 1kg,Household,21,136.5
+2025-02-02,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-02-03,P005,Laundry Detergent 1kg,Household,9,58.5
+2025-02-04,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-02-05,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-02-06,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-02-07,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-02-08,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-02-09,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-02-10,P005,Laundry Detergent 1kg,Household,6,39.0
+2025-02-11,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-02-12,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-02-13,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-02-14,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-02-15,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-02-16,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-02-17,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-02-18,P005,Laundry Detergent 1kg,Household,9,58.5
+2025-02-19,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-02-20,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-02-21,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-02-22,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-02-23,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-02-24,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-02-25,P005,Laundry Detergent 1kg,Household,9,58.5
+2025-02-26,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-02-27,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-02-28,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-03-01,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-03-02,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-03-03,P005,Laundry Detergent 1kg,Household,9,58.5
+2025-03-04,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-03-05,P005,Laundry Detergent 1kg,Household,9,58.5
+2025-03-06,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-03-07,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-03-08,P005,Laundry Detergent 1kg,Household,19,123.5
+2025-03-09,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-03-10,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-03-11,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-03-12,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-03-13,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-03-14,P005,Laundry Detergent 1kg,Household,19,123.5
+2025-03-15,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-03-16,P005,Laundry Detergent 1kg,Household,8,52.0
+2025-03-17,P005,Laundry Detergent 1kg,Household,7,45.5
+2025-03-18,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-03-19,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-03-20,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-03-21,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-03-22,P005,Laundry Detergent 1kg,Household,24,156.0
+2025-03-23,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-03-24,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-03-25,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-03-26,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-03-27,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-03-28,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-03-29,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-03-30,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-03-31,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-04-01,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-04-02,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-04-03,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-04-04,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-04-05,P005,Laundry Detergent 1kg,Household,19,123.5
+2025-04-06,P005,Laundry Detergent 1kg,Household,19,123.5
+2025-04-07,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-04-08,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-04-09,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-04-10,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-04-11,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-04-12,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-04-13,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-04-14,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-04-15,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-04-16,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-04-17,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-04-18,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-04-19,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-04-20,P005,Laundry Detergent 1kg,Household,8,52.0
+2025-04-21,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-04-22,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-04-23,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-04-24,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-04-25,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-04-26,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-04-27,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-04-28,P005,Laundry Detergent 1kg,Household,7,45.5
+2025-04-29,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-04-30,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-05-01,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-05-02,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-05-03,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-05-04,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-05-05,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-05-06,P005,Laundry Detergent 1kg,Household,6,39.0
+2025-05-07,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-05-08,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-05-09,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-05-10,P005,Laundry Detergent 1kg,Household,19,123.5
+2025-05-11,P005,Laundry Detergent 1kg,Household,8,52.0
+2025-05-12,P005,Laundry Detergent 1kg,Household,8,52.0
+2025-05-13,P005,Laundry Detergent 1kg,Household,19,123.5
+2025-05-14,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-05-15,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-05-16,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-05-17,P005,Laundry Detergent 1kg,Household,21,136.5
+2025-05-18,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-05-19,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-05-20,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-05-21,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-05-22,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-05-23,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-05-24,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-05-25,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-05-26,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-05-27,P005,Laundry Detergent 1kg,Household,19,123.5
+2025-05-28,P005,Laundry Detergent 1kg,Household,7,45.5
+2025-05-29,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-05-30,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-05-31,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-06-01,P005,Laundry Detergent 1kg,Household,19,123.5
+2025-06-02,P005,Laundry Detergent 1kg,Household,8,52.0
+2025-06-03,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-06-04,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-06-05,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-06-06,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-06-07,P005,Laundry Detergent 1kg,Household,19,123.5
+2025-06-08,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-06-09,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-06-10,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-06-11,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-06-12,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-06-13,P005,Laundry Detergent 1kg,Household,20,130.0
+2025-06-14,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-06-15,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-06-16,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-06-17,P005,Laundry Detergent 1kg,Household,8,52.0
+2025-06-18,P005,Laundry Detergent 1kg,Household,19,123.5
+2025-06-19,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-06-20,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-06-21,P005,Laundry Detergent 1kg,Household,24,156.0
+2025-06-22,P005,Laundry Detergent 1kg,Household,21,136.5
+2025-06-23,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-06-24,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-06-25,P005,Laundry Detergent 1kg,Household,8,52.0
+2025-06-26,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-06-27,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-06-28,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-06-29,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-06-30,P005,Laundry Detergent 1kg,Household,7,45.5
+2025-07-01,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-07-02,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-07-03,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-07-04,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-07-05,P005,Laundry Detergent 1kg,Household,23,149.5
+2025-07-06,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-07-07,P005,Laundry Detergent 1kg,Household,9,58.5
+2025-07-08,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-07-09,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-07-10,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-07-11,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-07-12,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-07-13,P005,Laundry Detergent 1kg,Household,20,130.0
+2025-07-14,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-07-15,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-07-16,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-07-17,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-07-18,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-07-19,P005,Laundry Detergent 1kg,Household,20,130.0
+2025-07-20,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-07-21,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-07-22,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-07-23,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-07-24,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-07-25,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-07-26,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-07-27,P005,Laundry Detergent 1kg,Household,26,169.0
+2025-07-28,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-07-29,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-07-30,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-07-31,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-08-01,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-08-02,P005,Laundry Detergent 1kg,Household,23,149.5
+2025-08-03,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-08-04,P005,Laundry Detergent 1kg,Household,8,52.0
+2025-08-05,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-08-06,P005,Laundry Detergent 1kg,Household,9,58.5
+2025-08-07,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-08-08,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-08-09,P005,Laundry Detergent 1kg,Household,21,136.5
+2025-08-10,P005,Laundry Detergent 1kg,Household,21,136.5
+2025-08-11,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-08-12,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-08-13,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-08-14,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-08-15,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-08-16,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-08-17,P005,Laundry Detergent 1kg,Household,24,156.0
+2025-08-18,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-08-19,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-08-20,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-08-21,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-08-22,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-08-23,P005,Laundry Detergent 1kg,Household,25,162.5
+2025-08-24,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-08-25,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-08-26,P005,Laundry Detergent 1kg,Household,6,39.0
+2025-08-27,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-08-28,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-08-29,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-08-30,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-08-31,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-09-01,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-09-02,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-09-03,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-09-04,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-09-05,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-09-06,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-09-07,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-09-08,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-09-09,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-09-10,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-09-11,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-09-12,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-09-13,P005,Laundry Detergent 1kg,Household,19,123.5
+2025-09-14,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-09-15,P005,Laundry Detergent 1kg,Household,9,58.5
+2025-09-16,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-09-17,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-09-18,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-09-19,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-09-20,P005,Laundry Detergent 1kg,Household,23,149.5
+2025-09-21,P005,Laundry Detergent 1kg,Household,19,123.5
+2025-09-22,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-09-23,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-09-24,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-09-25,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-09-26,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-09-27,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-09-28,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-09-29,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-09-30,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-10-01,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-10-02,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-10-03,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-10-04,P005,Laundry Detergent 1kg,Household,20,130.0
+2025-10-05,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-10-06,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-10-07,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-10-08,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-10-09,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-10-10,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-10-11,P005,Laundry Detergent 1kg,Household,23,149.5
+2025-10-12,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-10-13,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-10-14,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-10-15,P005,Laundry Detergent 1kg,Household,8,52.0
+2025-10-16,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-10-17,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-10-18,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-10-19,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-10-20,P005,Laundry Detergent 1kg,Household,4,26.0
+2025-10-21,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-10-22,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-10-23,P005,Laundry Detergent 1kg,Household,24,156.0
+2025-10-24,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-10-25,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-10-26,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-10-27,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-10-28,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-10-29,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-10-30,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-10-31,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-11-01,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-11-02,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-11-03,P005,Laundry Detergent 1kg,Household,3,19.5
+2025-11-04,P005,Laundry Detergent 1kg,Household,20,130.0
+2025-11-05,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-11-06,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-11-07,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-11-08,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-11-09,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-11-10,P005,Laundry Detergent 1kg,Household,8,52.0
+2025-11-11,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-11-12,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-11-13,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-11-14,P005,Laundry Detergent 1kg,Household,14,91.0
+2025-11-15,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-11-16,P005,Laundry Detergent 1kg,Household,23,149.5
+2025-11-17,P005,Laundry Detergent 1kg,Household,7,45.5
+2025-11-18,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-11-19,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-11-20,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-11-21,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-11-22,P005,Laundry Detergent 1kg,Household,17,110.5
+2025-11-23,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-11-24,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-11-25,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-11-26,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-11-27,P005,Laundry Detergent 1kg,Household,7,45.5
+2025-11-28,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-11-29,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-11-30,P005,Laundry Detergent 1kg,Household,9,58.5
+2025-12-01,P005,Laundry Detergent 1kg,Household,9,58.5
+2025-12-02,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-12-03,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-12-04,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-12-05,P005,Laundry Detergent 1kg,Household,8,52.0
+2025-12-06,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-12-07,P005,Laundry Detergent 1kg,Household,18,117.0
+2025-12-08,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-12-09,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-12-10,P005,Laundry Detergent 1kg,Household,9,58.5
+2025-12-11,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-12-12,P005,Laundry Detergent 1kg,Household,23,149.5
+2025-12-13,P005,Laundry Detergent 1kg,Household,19,123.5
+2025-12-14,P005,Laundry Detergent 1kg,Household,9,58.5
+2025-12-15,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-12-16,P005,Laundry Detergent 1kg,Household,20,130.0
+2025-12-17,P005,Laundry Detergent 1kg,Household,9,58.5
+2025-12-18,P005,Laundry Detergent 1kg,Household,16,104.0
+2025-12-19,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-12-20,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-12-21,P005,Laundry Detergent 1kg,Household,15,97.5
+2025-12-22,P005,Laundry Detergent 1kg,Household,11,71.5
+2025-12-23,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-12-24,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-12-25,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-12-26,P005,Laundry Detergent 1kg,Household,10,65.0
+2025-12-27,P005,Laundry Detergent 1kg,Household,19,123.5
+2025-12-28,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-12-29,P005,Laundry Detergent 1kg,Household,13,84.5
+2025-12-30,P005,Laundry Detergent 1kg,Household,12,78.0
+2025-12-31,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-01-01,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-01-02,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-01-03,P005,Laundry Detergent 1kg,Household,17,110.5
+2026-01-04,P005,Laundry Detergent 1kg,Household,17,110.5
+2026-01-05,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-01-06,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-01-07,P005,Laundry Detergent 1kg,Household,5,32.5
+2026-01-08,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-01-09,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-01-10,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-01-11,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-01-12,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-01-13,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-01-14,P005,Laundry Detergent 1kg,Household,7,45.5
+2026-01-15,P005,Laundry Detergent 1kg,Household,20,130.0
+2026-01-16,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-01-17,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-01-18,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-01-19,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-01-20,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-01-21,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-01-22,P005,Laundry Detergent 1kg,Household,19,123.5
+2026-01-23,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-01-24,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-01-25,P005,Laundry Detergent 1kg,Household,21,136.5
+2026-01-26,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-01-27,P005,Laundry Detergent 1kg,Household,8,52.0
+2026-01-28,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-01-29,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-01-30,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-01-31,P005,Laundry Detergent 1kg,Household,17,110.5
+2026-02-01,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-02-02,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-02-03,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-02-04,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-02-05,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-02-06,P005,Laundry Detergent 1kg,Household,17,110.5
+2026-02-07,P005,Laundry Detergent 1kg,Household,18,117.0
+2026-02-08,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-02-09,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-02-10,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-02-11,P005,Laundry Detergent 1kg,Household,7,45.5
+2026-02-12,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-02-13,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-02-14,P005,Laundry Detergent 1kg,Household,22,143.0
+2026-02-15,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-02-16,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-02-17,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-02-18,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-02-19,P005,Laundry Detergent 1kg,Household,6,39.0
+2026-02-20,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-02-21,P005,Laundry Detergent 1kg,Household,20,130.0
+2026-02-22,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-02-23,P005,Laundry Detergent 1kg,Household,7,45.5
+2026-02-24,P005,Laundry Detergent 1kg,Household,8,52.0
+2026-02-25,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-02-26,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-02-27,P005,Laundry Detergent 1kg,Household,22,143.0
+2026-02-28,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-03-01,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-03-02,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-03-03,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-03-04,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-03-05,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-03-06,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-03-07,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-03-08,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-03-09,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-03-10,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-03-11,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-03-12,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-03-13,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-03-14,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-03-15,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-03-16,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-03-17,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-03-18,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-03-19,P005,Laundry Detergent 1kg,Household,6,39.0
+2026-03-20,P005,Laundry Detergent 1kg,Household,19,123.5
+2026-03-21,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-03-22,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-03-23,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-03-24,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-03-25,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-03-26,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-03-27,P005,Laundry Detergent 1kg,Household,8,52.0
+2026-03-28,P005,Laundry Detergent 1kg,Household,17,110.5
+2026-03-29,P005,Laundry Detergent 1kg,Household,19,123.5
+2026-03-30,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-03-31,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-04-01,P005,Laundry Detergent 1kg,Household,17,110.5
+2026-04-02,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-04-03,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-04-04,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-04-05,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-04-06,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-04-07,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-04-08,P005,Laundry Detergent 1kg,Household,5,32.5
+2026-04-09,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-04-10,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-04-11,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-04-12,P005,Laundry Detergent 1kg,Household,19,123.5
+2026-04-13,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-04-14,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-04-15,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-04-16,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-04-17,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-04-18,P005,Laundry Detergent 1kg,Household,18,117.0
+2026-04-19,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-04-20,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-04-21,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-04-22,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-04-23,P005,Laundry Detergent 1kg,Household,21,136.5
+2026-04-24,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-04-25,P005,Laundry Detergent 1kg,Household,19,123.5
+2026-04-26,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-04-27,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-04-28,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-04-29,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-04-30,P005,Laundry Detergent 1kg,Household,17,110.5
+2026-05-01,P005,Laundry Detergent 1kg,Household,19,123.5
+2026-05-02,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-05-03,P005,Laundry Detergent 1kg,Household,17,110.5
+2026-05-04,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-05-05,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-05-06,P005,Laundry Detergent 1kg,Household,18,117.0
+2026-05-07,P005,Laundry Detergent 1kg,Household,7,45.5
+2026-05-08,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-05-09,P005,Laundry Detergent 1kg,Household,17,110.5
+2026-05-10,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-05-11,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-05-12,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-05-13,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-05-14,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-05-15,P005,Laundry Detergent 1kg,Household,19,123.5
+2026-05-16,P005,Laundry Detergent 1kg,Household,18,117.0
+2026-05-17,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-05-18,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-05-19,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-05-20,P005,Laundry Detergent 1kg,Household,3,19.5
+2026-05-21,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-05-22,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-05-23,P005,Laundry Detergent 1kg,Household,19,123.5
+2026-05-24,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-05-25,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-05-26,P005,Laundry Detergent 1kg,Household,5,32.5
+2026-05-27,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-05-28,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-05-29,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-05-30,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-05-31,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-06-01,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-06-02,P005,Laundry Detergent 1kg,Household,21,136.5
+2026-06-03,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-06-04,P005,Laundry Detergent 1kg,Household,21,136.5
+2026-06-05,P005,Laundry Detergent 1kg,Household,24,156.0
+2026-06-06,P005,Laundry Detergent 1kg,Household,18,117.0
+2026-06-07,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-06-08,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-06-09,P005,Laundry Detergent 1kg,Household,18,117.0
+2026-06-10,P005,Laundry Detergent 1kg,Household,20,130.0
+2026-06-11,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-06-12,P005,Laundry Detergent 1kg,Household,19,123.5
+2026-06-13,P005,Laundry Detergent 1kg,Household,22,143.0
+2026-06-14,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-06-15,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-06-16,P005,Laundry Detergent 1kg,Household,6,39.0
+2026-06-17,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-06-18,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-06-19,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-06-20,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-06-21,P005,Laundry Detergent 1kg,Household,18,117.0
+2026-06-22,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-06-23,P005,Laundry Detergent 1kg,Household,19,123.5
+2026-06-24,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-06-25,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-06-26,P005,Laundry Detergent 1kg,Household,21,136.5
+2026-06-27,P005,Laundry Detergent 1kg,Household,22,143.0
+2026-06-28,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-06-29,P005,Laundry Detergent 1kg,Household,8,52.0
+2026-06-30,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-07-01,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-07-02,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-07-03,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-07-04,P005,Laundry Detergent 1kg,Household,19,123.5
+2026-07-05,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-07-06,P005,Laundry Detergent 1kg,Household,18,117.0
+2026-07-07,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-07-08,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-07-09,P005,Laundry Detergent 1kg,Household,8,52.0
+2026-07-10,P005,Laundry Detergent 1kg,Household,7,45.5
+2026-07-11,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-07-12,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-07-13,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-07-14,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-07-15,P005,Laundry Detergent 1kg,Household,17,110.5
+2026-07-16,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-07-17,P005,Laundry Detergent 1kg,Household,18,117.0
+2026-07-18,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-07-19,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-07-20,P005,Laundry Detergent 1kg,Household,20,130.0
+2026-07-21,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-07-22,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-07-23,P005,Laundry Detergent 1kg,Household,23,149.5
+2026-07-24,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-07-25,P005,Laundry Detergent 1kg,Household,18,117.0
+2026-07-26,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-07-27,P005,Laundry Detergent 1kg,Household,8,52.0
+2026-07-28,P005,Laundry Detergent 1kg,Household,17,110.5
+2026-07-29,P005,Laundry Detergent 1kg,Household,20,130.0
+2026-07-30,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-07-31,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-08-01,P005,Laundry Detergent 1kg,Household,25,162.5
+2026-08-02,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-08-03,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-08-04,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-08-05,P005,Laundry Detergent 1kg,Household,20,130.0
+2026-08-06,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-08-07,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-08-08,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-08-09,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-08-10,P005,Laundry Detergent 1kg,Household,6,39.0
+2026-08-11,P005,Laundry Detergent 1kg,Household,8,52.0
+2026-08-12,P005,Laundry Detergent 1kg,Household,20,130.0
+2026-08-13,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-08-14,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-08-15,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-08-16,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-08-17,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-08-18,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-08-19,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-08-20,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-08-21,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-08-22,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-08-23,P005,Laundry Detergent 1kg,Household,24,156.0
+2026-08-24,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-08-25,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-08-26,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-08-27,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-08-28,P005,Laundry Detergent 1kg,Household,23,149.5
+2026-08-29,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-08-30,P005,Laundry Detergent 1kg,Household,17,110.5
+2026-08-31,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-09-01,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-09-02,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-09-03,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-09-04,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-09-05,P005,Laundry Detergent 1kg,Household,18,117.0
+2026-09-06,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-09-07,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-09-08,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-09-09,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-09-10,P005,Laundry Detergent 1kg,Household,18,117.0
+2026-09-11,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-09-12,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-09-13,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-09-14,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-09-15,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-09-16,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-09-17,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-09-18,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-09-19,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-09-20,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-09-21,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-09-22,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-09-23,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-09-24,P005,Laundry Detergent 1kg,Household,19,123.5
+2026-09-25,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-09-26,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-09-27,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-09-28,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-09-29,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-09-30,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-10-01,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-10-02,P005,Laundry Detergent 1kg,Household,19,123.5
+2026-10-03,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-10-04,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-10-05,P005,Laundry Detergent 1kg,Household,10,65.0
+2026-10-06,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-10-07,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-10-08,P005,Laundry Detergent 1kg,Household,21,136.5
+2026-10-09,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-10-10,P005,Laundry Detergent 1kg,Household,23,149.5
+2026-10-11,P005,Laundry Detergent 1kg,Household,21,136.5
+2026-10-12,P005,Laundry Detergent 1kg,Household,18,117.0
+2026-10-13,P005,Laundry Detergent 1kg,Household,14,91.0
+2026-10-14,P005,Laundry Detergent 1kg,Household,20,130.0
+2026-10-15,P005,Laundry Detergent 1kg,Household,9,58.5
+2026-10-16,P005,Laundry Detergent 1kg,Household,13,84.5
+2026-10-17,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-10-18,P005,Laundry Detergent 1kg,Household,17,110.5
+2026-10-19,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-10-20,P005,Laundry Detergent 1kg,Household,15,97.5
+2026-10-21,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-10-22,P005,Laundry Detergent 1kg,Household,20,130.0
+2026-10-23,P005,Laundry Detergent 1kg,Household,17,110.5
+2026-10-24,P005,Laundry Detergent 1kg,Household,16,104.0
+2026-10-25,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-10-26,P005,Laundry Detergent 1kg,Household,11,71.5
+2026-10-27,P005,Laundry Detergent 1kg,Household,18,117.0
+2026-10-28,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-10-29,P005,Laundry Detergent 1kg,Household,12,78.0
+2026-10-30,P005,Laundry Detergent 1kg,Household,8,52.0
+2026-10-31,P005,Laundry Detergent 1kg,Household,15,97.5

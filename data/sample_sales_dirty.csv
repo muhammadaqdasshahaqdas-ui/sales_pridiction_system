@@ -1,0 +1,12 @@
+date,product_id,product_name,category,quantity,amount
+2026-01-05,P101,Green Tea,Beverages,10,25.00
+2026-01-06,P101,Green Tea,Beverages,12,30.00
+2026-01-06,P101,Green Tea,Beverages,12,30.00
+2026-01-07,P101,Green Tea,Beverages,,20.00
+not a date,P101,Green Tea,Beverages,5,12.50
+2026-01-08,P101,Green Tea,Beverages,-3,7.50
+2026-01-09,P101,Green Tea,Beverages,2.5,6.25
+2026-01-10,P101,Green Tea,Beverages,4,-10
+2026-01-11,P/102,Coffee,Beverages,4,16.00
+2026-01-12,p101,Green Tea,Beverages,8,"1,200.50"
+2026-01-13,P102,Coffee,Beverages,6,24.00
